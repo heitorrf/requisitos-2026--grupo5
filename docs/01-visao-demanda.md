@@ -1,5 +1,10 @@
 # Visão da Demanda (VD) — UniShare
 
+## Nota de evolução do produto
+
+A [versão completa](versao-completa.md) amplia a experiência de futuros estudantes, monitores, alunos locais, intercambistas e professores; preserva o foco social e a linha de base de requisitos. Não substitui o AVA.
+
+
 <p align="center"><img src="assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
 **UniShare — Rede Social Acadêmica Internacional**

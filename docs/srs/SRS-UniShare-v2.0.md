@@ -1,5 +1,10 @@
 # Especificação de Requisitos de Software (SRS) — UniShare
 
+## Nota de evolução do protótipo
+
+Esta SRS preserva a linha de base formal. A [versão completa e extensões propostas](../versao-completa.md) documenta o escopo demonstrativo atual e critérios adicionais para futura formalização.
+
+
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
 **Grupo 5 · Versão 2.0 · 30/11/2026**

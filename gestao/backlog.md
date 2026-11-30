@@ -1,5 +1,10 @@
 # Backlog Priorizado — UniShare
 
+## Extensões da versão completa
+
+Consultar [escopo e critérios adicionais](../docs/versao-completa.md). Os itens EXT são propostas para formalização e validação futura, não issues automaticamente criadas no GitHub.
+
+
 <p align="center"><img src="../docs/assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
 **Grupo 5 · Versão 1.1 · 30/11/2026**

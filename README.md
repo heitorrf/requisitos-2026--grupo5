@@ -1,22 +1,35 @@
-# UniShare — Rede Social Acadêmica Internacional
+# UniShare — Sua universidade, além da sala de aula.
+
+## Entrega atual — P3 / versão completa
+
+[**Pitch em PDF**](apresentacao/Pitch-UniShare.pdf) · [PowerPoint editável](apresentacao/Pitch-UniShare.pptx) · [Roteiro de 9min20s](apresentacao/roteiro-apresentacao.md) · [Pitch web](pitch.html) · [Escopo das 18 etapas e rastreabilidade das extensões](docs/versao-completa.md) · [HTML independente](prototipo/UniShare-Completo.html)
+
+[**Revisão da tradução bidirecional**](docs/validacao/traducao-p3.md) · [Captura do feed traduzido](apresentacao/capturas/UniShare-Traducao-Feed.png)
+
+A versão atual integra descoberta, matrícula simulada, comunidades, Guia Local, campus, Buddy, eventos, futuros estudantes e monitoria. A documentação formal abaixo é a linha de base P3; as extensões estão registradas separadamente. A aplicação é demonstrativa e independente da Unifor. Os dados são fictícios.
+
 
 <p align="center"><img src="docs/assets/logo-unishare.png" alt="Logomarca UniShare" width="560"></p>
 
-**Conectando pessoas. Compartilhando conhecimento.**
+**Uma comunidade universitária multicultural.**
 
-Projeto acadêmico do **Grupo 5**, curso de Análise e Desenvolvimento de Sistemas (ADS), Universidade de Fortaleza (Unifor), disciplina de Requisitos e Modelagem de Sistemas. Tema: Sistema de Apoio à Internacionalização.
+O UniShare conecta futuros estudantes, alunos locais, intercambistas, monitores e professores. A aplicação demonstrativa é independente da Unifor, com foco inicial na comunidade da instituição.
+
+[**Acessar UniShare**](https://heitorrf.github.io/requisitos-2026--grupo5/prototipo/) · [Edição Campus e mudanças](docs/evolucao-campus.md) · [Capturas atuais](prototipo/README.md).
 
 ## Sobre o projeto
 
 Estudar em outro país exige conhecer pessoas, compreender a rotina universitária, encontrar informações de adaptação e superar barreiras linguísticas. O UniShare propõe uma rede social acadêmica que aproxima estudantes locais, intercambistas e professores em um ambiente de colaboração e integração cultural.
 
-A proposta combina a dinâmica de comunicação do Twitter/X com a descoberta de pessoas e oportunidades do LinkedIn, acrescida de ferramentas de organização acadêmica e tradução sob demanda. A plataforma complementa, mas não substitui, sistemas acadêmicos oficiais.
+A proposta combina a dinâmica de comunicação do Twitter/X, a descoberta de pessoas e oportunidades do LinkedIn e a exploração de destinos inspirada em plataformas de turismo como a Decolar. O Guia Local reúne orientações de moradia, turismo, cultura, gastronomia, transporte, serviços e estudo. A comunicação e a tradução sob demanda apoiam a integração entre culturas. A plataforma complementa, mas não substitui, sistemas acadêmicos oficiais.
 
-<p align="center"><img src="prototipo/mockups/feed.png" alt="Mockup conceitual da interface inicial do UniShare" width="950"></p>
+<p align="center"><img src="prototipo/capturas-campus/feed.png" alt="Interface inicial navegável do UniShare" width="950"></p>
 
 *Captura do protótipo navegável, com dados fictícios.*
 
-## Público e funcionalidades
+## Público e funcionalidades — linha de base P3
+
+A edição Campus amplia a experiência de entrada, convivência, matrícula simulada e monitoria. O [registro de evolução](docs/evolucao-campus.md) descreve os comportamentos adicionais. As tabelas, documentos e diagramas abaixo permanecem como referência histórica da P3 e não constituem uma especificação integral da nova edição.
 
 Estudantes locais e intercambistas participam da rede, enquanto professores autorizados organizam suas turmas. Administradores atuam na governança da plataforma. Visitantes e candidatos a professor têm acesso condicionado ao seu papel.
 
@@ -57,9 +70,15 @@ O contexto e os diagramas modulares complementam a visão geral. As imagens SVG 
 
 ## Prototipação
 
-O [protótipo navegável](prototipo/index.html) permite demonstrar os fluxos de criação de grupos, integração por turmas, troca de mensagens e internacionalização. O [índice visual](prototipo/README.md) reúne doze wireframes e doze capturas, com rastreabilidade para os casos de uso. A simulação utiliza dados fictícios e não depende de backend.
+O [protótipo navegável publicado via GitHub Pages](https://heitorrf.github.io/requisitos-2026--grupo5/prototipo/) representa a experiência de entrada, adaptação e integração do usuário. O acesso também está disponível pelo arquivo [index.html](prototipo/index.html), após extração ou clonagem do repositório.
 
-## Apresentação final — P3
+O Guia Local contém 24 exemplos de lugares, regiões, gastronomia e orientações, distribuídos em sete categorias. A jornada de adaptação, os favoritos, o feed, as conexões, os grupos, as turmas, as mensagens e a moderação utilizam estado local no navegador, com contas de demonstração distintas. Não há servidor, autenticação real, envio de e-mails ou comunicação entre dispositivos. A tradução PT/EN usa exemplos locais e tradução automática condicional.
+
+<p align="center"><img src="prototipo/capturas-campus/guia.png" alt="Guia Local do UniShare" width="950"></p>
+
+O [índice visual e guia de utilização](prototipo/README.md) reúne as capturas da edição Campus e o histórico visual da P3. Consulte também a [cobertura de requisitos do protótipo](docs/validacao/cobertura-prototipo.md).
+
+## Apresentação final — P3 (histórico)
 
 [Pitch em PDF](apresentacao/Pitch-UniShare.pdf) · [Pitch HTML](pitch.html) · [Roteiro da apresentação](apresentacao/roteiro-apresentacao.md) · [Evolução por sprint](gestao/entregas-p3.md)
 
@@ -75,7 +94,7 @@ O pitch segue as seções do [template Feira Livre](https://github.com/marcelobe
 | 2 | M2 | SRS, consistência e prototipação |
 | 3 | M3 | Revisão do escopo, protótipo navegável e pitch final |
 
-A Sprint 3 incorpora o feedback docente de 25/11/2026: internacionalização como foco, turmas exclusivamente para agrupamento e ligação das interfaces. A especificação ativa contém 35 RFs/CDUs, 22 RNFs e 16 regras de negócio. Os IDs retirados são documentados no [registro de evolução](gestao/entregas-p3.md). As entrevistas com usuários finais ainda não foram comprovadas; o estado das issues deve ser consultado no GitHub Projects.
+A Sprint 3 incorpora o feedback docente de 25/11/2026: internacionalização como foco, turmas exclusivamente para agrupamento e ligação das interfaces. A especificação de referência da P3 contém 35 RFs/CDUs, 22 RNFs e 16 regras de negócio. Os IDs retirados são documentados no [registro de evolução](gestao/entregas-p3.md). As entrevistas com usuários finais ainda não foram comprovadas; o estado das issues deve ser consultado no GitHub Projects.
 
 ## Organização
 
@@ -95,6 +114,10 @@ index.html       Página de entrada para publicação estática
 - Orientações P1, P2 e P3 da disciplina (estrutura SRS solicitada: IEEE 830).
 - Twitter/X e LinkedIn — referências conceituais de interação e interface, não integrações.
 
-## Equipe
+## Sobre a edição
 
-**Grupo 5 — ADS / Unifor.** Projeto acadêmico — Requisitos e Modelagem de Sistemas.
+Aplicação demonstrativa independente; sem autenticação, integração institucional ou comunicação entre dispositivos em produção.
+
+## Descoberta e pesquisa
+
+[Documentação da etapa 06](prototipo/DESCOBERTA.md) · [Abrir protótipo](prototipo/index.html)
