@@ -9,6 +9,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## 1. Nome do Caso de Uso
 
@@ -48,7 +49,7 @@ Não se aplica. As permissões gerais são verificadas pelo sistema quando a ope
 
 ## 7. Fluxos Alternativos
 
-**A1.** P3: Estudante sem vínculo visualiza informações de ingresso, não materiais e notas. O caso termina após a ação descrita, exceto quando houver retorno indicado.
+**A1.** P3: Estudante sem vínculo visualiza informações de ingresso, não a lista privada de participantes. O caso termina após a ação descrita, exceto quando houver retorno indicado.
 
 **A2.** P2: Se não houver turmas, apresenta estado vazio. O caso termina após a ação descrita, exceto quando houver retorno indicado.
 
@@ -70,17 +71,19 @@ Alta — estimativa a validar.
 
 ## 13. Interface Visual
 
+[Fluxo demonstrativo](../../../prototipo/index.html#turmas).
+
 Referência visual: [Turmas](../../../prototipo/mockups/turmas.png). Consultar [wireframes, cobertura e ressalvas](../../../prototipo/README.md). As imagens ilustram o contexto da funcionalidade; não comprovam execução, permissões ou fluxos alternativos.
 
 ## 14. Observações e critério de aceitação
 
-**Aceitação:** Estudante não inscrito não visualiza materiais privados; professor vê suas turmas.
+**Aceitação:** Estudante não inscrito não visualiza a lista privada de participantes; professor vê suas turmas.
 
 **Regras relacionadas:** [RN-06](../../requisitos/regras-de-negocio.md#rn-06)
 
 ## 15. Referências
 
-- [Visão 4.1](../../01-visao-demanda.md): NEC-07 / F-23.
+- [Visão 5.0](../../01-visao-demanda.md): NEC-07 / F-23.
 - [Requisitos funcionais](../../requisitos/requisitos-funcionais.md): RF-23.
 - [Glossário](../../requisitos/glossario.md).
 - [Diagrama M04](../../../diagramas-uml/casos-de-uso/M04.svg).

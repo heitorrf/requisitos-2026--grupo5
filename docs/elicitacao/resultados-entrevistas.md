@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -12,9 +12,11 @@
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
 
+| 30/11/2026 | 1.1 | Registro de feedback docente e atualização de necessidades | Grupo 5 |
+
 ## Situação das entrevistas
 
-**Não realizadas ou não comprovadas no material recebido.** Não há transcrições, participantes, datas, respostas ou consentimentos fornecidos. Este documento não substitui entrevistas exigidas na P1. As necessidades abaixo são resultados da análise documental da proposta inicial, não depoimentos. A issue de realização de entrevistas permanece pendente até a equipe registrar sessões reais ou receber orientação expressa do professor sobre alternativa.
+**Não há registro de entrevistas realizadas.** Não há transcrições, participantes, datas, respostas ou consentimentos registrados. Este documento não substitui entrevistas exigidas na P1. As necessidades abaixo são resultados da análise documental da proposta inicial, não depoimentos. A issue de realização de entrevistas permanece pendente até a equipe registrar sessões reais ou receber orientação expressa do professor sobre alternativa.
 
 ## Fontes efetivamente disponíveis
 
@@ -34,8 +36,7 @@
 | NEC-04 | Organizar e participar de grupos de estudo | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
 | NEC-05 | Encontrar locais, pontos turísticos, eventos e oportunidades | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
 | NEC-06 | Descobrir conteúdos relevantes à área e interesses | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
-| NEC-07 | Organizar turmas, materiais, atividades e comunicados | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
-| NEC-08 | Acompanhar entregas, notas, prazos e desempenho | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
+| NEC-07 | Agrupar estudantes e professores por turma para favorecer conexões | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
 | NEC-09 | Reduzir barreiras linguísticas na interface e nos conteúdos | Visão inicial do Grupo 5; refinamento proposto | Entrevistar público relacionado; confirmar prioridade e critérios |
 | NEC-10 | Garantir governança de perfis, catálogos e convivência | Premissa de operação e segurança proposta pelo Grupo 5 | Entrevistar público relacionado; confirmar prioridade e critérios |
 
@@ -46,3 +47,7 @@ Nenhuma sessão registrada. Utilize o formulário do [roteiro](roteiro-entrevist
 ## Síntese e encaminhamento
 
 O catálogo pode orientar o trabalho acadêmico como proposta. A linha de base quantitativa, critérios de sucesso, políticas de acesso e prioridades não foram validados com usuários. A equipe deve revisar a visão, SRS e backlog após novas evidências.
+
+## Revisão da Sprint 3
+
+O feedback docente de 25/11/2026 direcionou a proposta para internacionalização, turmas como agrupamentos, explicitação da criação de grupos e ligação das telas. Não constitui entrevista com usuários finais.

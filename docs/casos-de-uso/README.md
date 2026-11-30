@@ -44,7 +44,7 @@ Cada arquivo contém comportamento detalhado conforme o modelo LAPIS, com opera�
 | [CDU-20 — Divulgar Evento ou Oportunidade](M03/CDU-20.md) | AT-03 | RF-20 | Essencial |
 | [CDU-21 — Consultar Recomendações](M03/CDU-21.md) | AT-07 | RF-21 | Importante |
 
-## M04 — Gestão Acadêmica
+## M04 — Integração Acadêmica
 
 | CDU | Atores relacionados | RF | Prioridade |
 | --- | --- | --- | --- |
@@ -52,16 +52,6 @@ Cada arquivo contém comportamento detalhado conforme o modelo LAPIS, com opera�
 | [CDU-23 — Consultar Turmas](M04/CDU-23.md) | AT-08, AT-03 | RF-23 | Essencial |
 | [CDU-24 — Solicitar Participação em Turma](M04/CDU-24.md) | AT-08 | RF-24 | Essencial |
 | [CDU-25 — Gerenciar Participantes da Turma](M04/CDU-25.md) | AT-03 | RF-25 | Essencial |
-| [CDU-26 — Manter Material Acadêmico](M04/CDU-26.md) | AT-03 | RF-26 | Essencial |
-| [CDU-27 — Consultar Materiais Acadêmicos](M04/CDU-27.md) | AT-08, AT-03 | RF-27 | Essencial |
-| [CDU-28 — Manter Atividade](M04/CDU-28.md) | AT-03 | RF-28 | Essencial |
-| [CDU-29 — Consultar Atividades](M04/CDU-29.md) | AT-08, AT-03 | RF-29 | Essencial |
-| [CDU-30 — Submeter Atividade](M04/CDU-30.md) | AT-08 | RF-30 | Essencial |
-| [CDU-31 — Avaliar Entregas](M04/CDU-31.md) | AT-03 | RF-31 | Essencial |
-| [CDU-32 — Consultar Desempenho Individual](M04/CDU-32.md) | AT-08 | RF-32 | Essencial |
-| [CDU-33 — Acompanhar Desempenho da Turma](M04/CDU-33.md) | AT-03 | RF-33 | Importante |
-| [CDU-34 — Manter Comunicado](M04/CDU-34.md) | AT-03 | RF-34 | Essencial |
-| [CDU-35 — Consultar Comunicados](M04/CDU-35.md) | AT-08, AT-03 | RF-35 | Essencial |
 
 ## M05 — Acessibilidade Linguística
 
@@ -82,3 +72,7 @@ Cada arquivo contém comportamento detalhado conforme o modelo LAPIS, com opera�
 | [CDU-43 — Tratar Denúncias](M06/CDU-43.md) | AT-04 | RF-43 | Essencial |
 | [CDU-44 — Bloquear Usuário](M06/CDU-44.md) | AT-07 | RF-44 | Essencial |
 | [CDU-45 — Tratar Solicitação de Exclusão de Conta](M06/CDU-45.md) | AT-04 | RF-45 | Importante |
+
+## Controle de escopo — Sprint 3
+
+Os identificadores 26 a 35 foram retirados; os 35 identificadores ativos mantêm a numeração anterior. Ver [registro da revisão](../../gestao/entregas-p3.md).

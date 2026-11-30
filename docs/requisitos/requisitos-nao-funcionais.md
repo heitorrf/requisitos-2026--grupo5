@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -11,10 +11,11 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## 1. Requisitos de produto
 
-Os limites quantitativos são metas de especificação propostas, não medições. O protótipo estático não comprova desempenho, segurança ou persistência de um sistema real.
+Os limites quantitativos são metas de especificação propostas, não medições. O protótipo navegável demonstrativo não comprova desempenho, segurança ou persistência de um sistema real.
 
 ### 1.1 Eficiência de desempenho
 
@@ -34,7 +35,7 @@ Os limites quantitativos são metas de especificação propostas, não mediçõe
 
 | ID | Requisito e critério | Verificação | Estado |
 | --- | --- | --- | --- |
-| RNF-05 | Registros de notas, entregas, atividades e materiais só devem ser confirmados após persistência; em falha, manter estado anterior ou registrar falha sem sucesso indevido. | Interromper persistência e verificar integridade. | Proposto. |
+| RNF-05 | Registros de grupos, turmas e vínculos só devem ser confirmados após persistência; em falha, manter estado anterior ou registrar falha sem sucesso indevido. | Interromper persistência e verificar integridade. | Proposto. |
 | RNF-06 | Falha no envio de mensagem deve ser indicada; repetir uma mesma solicitação não deve criar mensagens duplicadas. | Simular timeout e repetir identificador de envio. | Proposto. |
 | RNF-20 | Itens de catálogo e divulgações devem registrar origem ou referência quando disponível, data de atualização e estado ativo/retirado. | Criar, atualizar e retirar item; verificar consulta e metadados. | Proposto. |
 | RNF-21 | Se serviço de tradução não responder em até 10 s, o sistema deve informar indisponibilidade, preservar original e permitir nova tentativa. | Simular atraso e erro do serviço. | Proposto; timeout a validar. |
@@ -47,14 +48,14 @@ Os limites quantitativos são metas de especificação propostas, não mediçõe
 | RNF-08 | O servidor deve validar autenticação, perfil, autoria e vínculo com turma/grupo em cada operação restrita; permissão negada não retorna dados privados. | Executar requisições diretas com contas sem permissão e sem sessão. | Proposto. |
 | RNF-09 | Senhas devem ser armazenadas por hash específico para senhas com sal individual, nunca em texto simples; credenciais e tokens não devem aparecer em logs. | Inspecionar armazenamento e logs de teste. | Proposto. |
 | RNF-17 | Tokens de confirmação e recuperação devem ser de uso único e expirar, respectivamente, em até 24 h e 30 min; sessões devem ser invalidadas no logout, redefinição de senha ou suspensão. | Testar token vencido, reutilizado e tentativa de sessão revogada. | Proposto; prazos a validar. |
-| RNF-18 | Ações administrativas e mudanças de nota devem registrar identificador do agente, data, operação, entidade e justificativa quando exigida; o registro não inclui segredos nem conteúdo privado desnecessário. | Executar ação e inspecionar trilha de auditoria. | Proposto. |
-| RNF-19 | Anexos de materiais e entregas devem aceitar PDF, PNG, JPEG e TXT de até 10 MB por arquivo, validar tipo e tamanho no servidor e impedir execução direta de arquivo enviado. | Submeter arquivos válidos, maiores que o limite e de tipo não permitido. | Proposto; limites a validar. |
+| RNF-18 | Ações administrativas e mudanças de vínculo devem registrar identificador do agente, data, operação, entidade e justificativa quando exigida; o registro não inclui segredos nem conteúdo privado desnecessário. | Executar ação e inspecionar trilha de auditoria. | Proposto. |
+| RNF-19 | Anexos de publicações devem aceitar PDF, PNG, JPEG e TXT de até 10 MB por arquivo, validar tipo e tamanho no servidor e impedir execução direta de arquivo enviado. | Submeter arquivos válidos, maiores que o limite e de tipo não permitido. | Proposto; limites a validar. |
 
 ### 1.5 Privacidade
 
 | ID | Requisito e critério | Verificação | Estado |
 | --- | --- | --- | --- |
-| RNF-10 | Notas, feedback, entregas e mensagens privadas não devem ser disponibilizados a terceiros sem autorização específica definida. | Testar com dois estudantes, professor de outra turma e administrador. | Proposto. |
+| RNF-10 | Listas privadas de participantes e mensagens privadas não devem ser disponibilizados a terceiros sem autorização específica definida. | Testar com dois estudantes, professor de outra turma e administrador. | Proposto. |
 | RNF-11 | O cadastro deve informar finalidade e campos opcionais; dados enviados a serviços externos devem ser mínimos e autorizados; e-mail privado não deve ser exposto em perfis. | Inspecionar telas e payloads de teste; conferir aviso e visibilidade. | Proposto; política pendente. |
 | RNF-22 | O sistema deve permitir registrar o tratamento de pedidos de exclusão e justificativas de retenção; o prazo de retenção será definido em política aprovada antes de implantação com dados reais. | Simular pedido, falha de processamento e conclusão; verificar estado e registro. | Dependente de política; não validado. |
 
@@ -75,7 +76,7 @@ Os limites quantitativos são metas de especificação propostas, não mediçõe
 
 ## 2. Requisitos organizacionais e externos
 
-Ambiente inicial: aplicação web, documentação versionada no GitHub e protótipo local/estático para apresentação. A integração com provedores depende de viabilidade, contrato e avaliação de privacidade. Nenhuma instituição foi autorizada a compartilhar dados reais. As condições legais e prazos de retenção permanecem pendentes.
+Ambiente inicial: aplicação web, documentação versionada no GitHub e protótipo local navegável para apresentação. A integração com provedores depende de viabilidade, contrato e avaliação de privacidade. Nenhuma instituição foi autorizada a compartilhar dados reais. As condições legais e prazos de retenção permanecem pendentes.
 
 ## 3. Validação
 

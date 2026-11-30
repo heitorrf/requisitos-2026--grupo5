@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -11,6 +11,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## Especificação
 
@@ -80,37 +81,13 @@ Regras de negócio propostas com base na visão inicial e nas decisões de model
 
 **O professor responsável autoriza o ingresso.**
 
-**Descrição:** O estudante só acessa materiais, atividades e comunicados privados quando possui vínculo ativo com a turma; somente professor responsável autoriza ou revoga participação.
+**Descrição:** O estudante só acessa a lista privada de participantes quando possui vínculo ativo com a turma; somente professor responsável autoriza ou revoga participação.
 
-**Verificação:** Usuário sem vínculo não obtém material por acesso direto.
-
-**Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
-
-**Casos relacionados:** [CDU-22](../casos-de-uso/M04/CDU-22.md), [CDU-23](../casos-de-uso/M04/CDU-23.md), [CDU-24](../casos-de-uso/M04/CDU-24.md), [CDU-25](../casos-de-uso/M04/CDU-25.md), [CDU-26](../casos-de-uso/M04/CDU-26.md), [CDU-27](../casos-de-uso/M04/CDU-27.md), [CDU-28](../casos-de-uso/M04/CDU-28.md), [CDU-29](../casos-de-uso/M04/CDU-29.md), [CDU-30](../casos-de-uso/M04/CDU-30.md), [CDU-34](../casos-de-uso/M04/CDU-34.md), [CDU-35](../casos-de-uso/M04/CDU-35.md)
-
-### RN-07
-
-**A plataforma restringe resultados acadêmicos.**
-
-**Descrição:** Estudante consulta suas próprias entregas, notas e feedback; professor consulta os resultados das turmas sob sua responsabilidade.
-
-**Verificação:** Estudante A não obtém a nota de B.
+**Verificação:** Usuário sem vínculo não obtém a lista privada de participantes por acesso direto.
 
 **Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
 
-**Casos relacionados:** [CDU-29](../casos-de-uso/M04/CDU-29.md), [CDU-30](../casos-de-uso/M04/CDU-30.md), [CDU-31](../casos-de-uso/M04/CDU-31.md), [CDU-32](../casos-de-uso/M04/CDU-32.md), [CDU-33](../casos-de-uso/M04/CDU-33.md)
-
-### RN-08
-
-**O UniShare mantém notas internas.**
-
-**Descrição:** Notas são registros internos da plataforma; não equivalem a notas oficiais, matrícula ou histórico institucional.
-
-**Verificação:** Interface de desempenho identifica resultados internos.
-
-**Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
-
-**Casos relacionados:** [CDU-31](../casos-de-uso/M04/CDU-31.md), [CDU-32](../casos-de-uso/M04/CDU-32.md), [CDU-33](../casos-de-uso/M04/CDU-33.md)
+**Casos relacionados:** [CDU-22](../casos-de-uso/M04/CDU-22.md), [CDU-23](../casos-de-uso/M04/CDU-23.md), [CDU-24](../casos-de-uso/M04/CDU-24.md), [CDU-25](../casos-de-uso/M04/CDU-25.md)
 
 ### RN-09
 
@@ -152,7 +129,7 @@ Regras de negócio propostas com base na visão inicial e nas decisões de model
 
 **A administração registra ações sensíveis.**
 
-**Descrição:** Concessão de perfil, suspensão, moderação e exclusão exigem autorização e registro de ator, instante, motivo e resultado. Não há acesso administrativo irrestrito a notas ou conversas.
+**Descrição:** Concessão de perfil, suspensão, moderação e exclusão exigem autorização e registro de ator, instante, motivo e resultado. Não há acesso administrativo irrestrito a conversas privadas.
 
 **Verificação:** Administrador visualiza apenas evidência autorizada e registra medida.
 
@@ -183,30 +160,6 @@ Regras de negócio propostas com base na visão inicial e nas decisões de model
 **Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
 
 **Casos relacionados:** [CDU-08](../casos-de-uso/M01/CDU-08.md), [CDU-45](../casos-de-uso/M06/CDU-45.md)
-
-### RN-15
-
-**A atividade define o prazo de entrega.**
-
-**Descrição:** Uma atividade possui prazo e pontuação máxima positiva; somente turma ativa e atividade aberta aceitam entrega até o prazo. Substituição, se habilitada, mantém versões anteriores.
-
-**Verificação:** Entrega após prazo ou encerramento é recusada.
-
-**Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
-
-**Casos relacionados:** [CDU-22](../casos-de-uso/M04/CDU-22.md), [CDU-28](../casos-de-uso/M04/CDU-28.md), [CDU-29](../casos-de-uso/M04/CDU-29.md), [CDU-30](../casos-de-uso/M04/CDU-30.md)
-
-### RN-16
-
-**A avaliação respeita a pontuação da atividade.**
-
-**Descrição:** A nota registrada pertence ao intervalo de zero à pontuação máxima. Atualização exige justificativa; ausência de nota não equivale a zero. Média coletiva considera apenas notas registradas.
-
-**Verificação:** Nota acima do máximo é recusada; média exclui itens sem nota.
-
-**Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
-
-**Casos relacionados:** [CDU-28](../casos-de-uso/M04/CDU-28.md), [CDU-31](../casos-de-uso/M04/CDU-31.md), [CDU-32](../casos-de-uso/M04/CDU-32.md), [CDU-33](../casos-de-uso/M04/CDU-33.md)
 
 ### RN-17
 
@@ -254,7 +207,7 @@ Regras de negócio propostas com base na visão inicial e nas decisões de model
 
 **Origem:** Documento de Visão 4.0 / decisão de modelagem proposta.
 
-**Casos relacionados:** [CDU-13](../casos-de-uso/M02/CDU-13.md), [CDU-26](../casos-de-uso/M04/CDU-26.md), [CDU-27](../casos-de-uso/M04/CDU-27.md), [CDU-30](../casos-de-uso/M04/CDU-30.md)
+**Casos relacionados:** [CDU-13](../casos-de-uso/M02/CDU-13.md)
 
 ## Checklist de validação
 

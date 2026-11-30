@@ -1,52 +1,42 @@
-# Prototipação — UniShare
+# Protótipo navegável — UniShare
 
-<p align="center"><img src="../docs/assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
+<p align="center"><img src="../docs/assets/logo-unishare.png" alt="UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.1 · 25/11/2026**
+**Grupo 5 · Sprint 3 · 30/11/2026**
 
-## Finalidade
+## Demonstração
 
-Representar visualmente a proposta de rede social acadêmica, inspirada no Twitter/X (feed, mensagens, navegação) e LinkedIn (perfis, conexões, descoberta de oportunidades), mantendo a identidade do UniShare. Os wireframes são esquemas de baixa fidelidade; os mockups são imagens conceituais de alta fidelidade, com dados fictícios. Nenhum deles é captura de uma aplicação em funcionamento.
-## Índice de interfaces
-| ID | Tela | Wireframe | Mockup | CDUs de referência |
-| --- | --- | --- | --- | --- |
-| IV-01 | Feed e publicações | [SVG](wireframes/01-feed.svg) | [PNG](mockups/feed.png) | [CDU-12](../docs/casos-de-uso/M02/CDU-12.md) · [CDU-13](../docs/casos-de-uso/M02/CDU-13.md) · [CDU-14](../docs/casos-de-uso/M02/CDU-14.md) · [CDU-37](../docs/casos-de-uso/M05/CDU-37.md) · [CDU-42](../docs/casos-de-uso/M06/CDU-42.md) |
-| IV-02 | Explorar e descobrir | [SVG](wireframes/02-explorar.svg) | [PNG](mockups/explorar.png) | [CDU-09](../docs/casos-de-uso/M02/CDU-09.md) · [CDU-10](../docs/casos-de-uso/M02/CDU-10.md) · [CDU-16](../docs/casos-de-uso/M02/CDU-16.md) · [CDU-18](../docs/casos-de-uso/M03/CDU-18.md) · [CDU-19](../docs/casos-de-uso/M03/CDU-19.md) · [CDU-20](../docs/casos-de-uso/M03/CDU-20.md) · [CDU-21](../docs/casos-de-uso/M03/CDU-21.md) |
-| IV-03 | Mensagens | [SVG](wireframes/03-mensagens.svg) | [PNG](mockups/mensagens.png) | [CDU-11](../docs/casos-de-uso/M02/CDU-11.md) · [CDU-37](../docs/casos-de-uso/M05/CDU-37.md) · [CDU-44](../docs/casos-de-uso/M06/CDU-44.md) |
-| IV-04 | Grupos de estudo | [SVG](wireframes/04-grupos.svg) | [PNG](mockups/grupos.png) | [CDU-15](../docs/casos-de-uso/M02/CDU-15.md) · [CDU-16](../docs/casos-de-uso/M02/CDU-16.md) · [CDU-17](../docs/casos-de-uso/M02/CDU-17.md) |
-| IV-05 | Turmas | [SVG](wireframes/05-turmas.svg) | [PNG](mockups/turmas.png) | [CDU-22](../docs/casos-de-uso/M04/CDU-22.md) · [CDU-23](../docs/casos-de-uso/M04/CDU-23.md) · [CDU-24](../docs/casos-de-uso/M04/CDU-24.md) · [CDU-25](../docs/casos-de-uso/M04/CDU-25.md) · [CDU-26](../docs/casos-de-uso/M04/CDU-26.md) · [CDU-27](../docs/casos-de-uso/M04/CDU-27.md) · [CDU-34](../docs/casos-de-uso/M04/CDU-34.md) · [CDU-35](../docs/casos-de-uso/M04/CDU-35.md) |
-| IV-06 | Atividades e entregas | [SVG](wireframes/06-atividades.svg) | [PNG](mockups/atividades.png) | [CDU-28](../docs/casos-de-uso/M04/CDU-28.md) · [CDU-29](../docs/casos-de-uso/M04/CDU-29.md) · [CDU-30](../docs/casos-de-uso/M04/CDU-30.md) · [CDU-31](../docs/casos-de-uso/M04/CDU-31.md) |
-| IV-07 | Notas e desempenho | [SVG](wireframes/07-notas.svg) | [PNG](mockups/notas.png) | [CDU-32](../docs/casos-de-uso/M04/CDU-32.md) · [CDU-33](../docs/casos-de-uso/M04/CDU-33.md) |
-| IV-08 | Perfil acadêmico | [SVG](wireframes/08-perfil.svg) | [PNG](mockups/perfil.png) | [CDU-05](../docs/casos-de-uso/M01/CDU-05.md) · [CDU-06](../docs/casos-de-uso/M01/CDU-06.md) · [CDU-07](../docs/casos-de-uso/M01/CDU-07.md) · [CDU-08](../docs/casos-de-uso/M01/CDU-08.md) · [CDU-10](../docs/casos-de-uso/M02/CDU-10.md) · [CDU-44](../docs/casos-de-uso/M06/CDU-44.md) |
-| IV-09 | Administração | [SVG](wireframes/09-administracao.svg) | [PNG](mockups/administracao.png) | [CDU-38](../docs/casos-de-uso/M06/CDU-38.md) · [CDU-39](../docs/casos-de-uso/M06/CDU-39.md) · [CDU-40](../docs/casos-de-uso/M06/CDU-40.md) · [CDU-41](../docs/casos-de-uso/M06/CDU-41.md) · [CDU-43](../docs/casos-de-uso/M06/CDU-43.md) · [CDU-45](../docs/casos-de-uso/M06/CDU-45.md) |
-| IV-10 | Acesso e cadastro | [SVG](wireframes/10-acesso.svg) | [PNG](mockups/acesso.png) | [CDU-01](../docs/casos-de-uso/M01/CDU-01.md) · [CDU-02](../docs/casos-de-uso/M01/CDU-02.md) · [CDU-03](../docs/casos-de-uso/M01/CDU-03.md) · [CDU-04](../docs/casos-de-uso/M01/CDU-04.md) · [CDU-36](../docs/casos-de-uso/M05/CDU-36.md) |
+[Abrir protótipo (arquivo HTML)](index.html) · [Pitch](../pitch.html)
 
-As associações mostram a área visual onde o caso de uso se insere; não significam que todas as ações do CDU estejam desenhadas.
-## Fluxos previstos (não executáveis)
-```mermaid
-flowchart LR
- A[Acesso] --> F[Feed]
- F --> E[Explorar]
- E --> P[Perfil]
- P --> M[Mensagens após conexão aceita]
- F --> G[Grupos]
- F --> T[Turmas]
- T --> AT[Atividades e materiais]
- AT --> N[Notas próprias]
- F --> P
- A --> AD[Administração autorizada]
-```
-## Referência visual
-![Feed UniShare](mockups/feed.png)
-## Ressalvas de consistência visual
-| Tela | Elemento ilustrativo | Decisão para a especificação |
-| --- | --- | --- |
-| Feed / Explorar | Botão Seguir e ícone de republicação | A regra atual exige solicitação e aceite de conexão (CDU-10); não há republicação independente especificada. |
-| Mensagens | Conversa coletiva, áudio/vídeo e anexos no compositor | O CDU-11 cobre mensagens diretas entre conexões aceitas. Chamadas e chat coletivo não integram o escopo atual; a imagem deve ser lida como referência de layout. |
-| Turmas / Notas | Disciplinas, média semestral e nota final | Os registros são internos e não oficiais. A média institucional não é especificada; usar resultados das atividades e feedback (CDU-32/33). |
-| Perfil | Conectar e editar na mesma tela, competências e conquistas | Editar somente perfil próprio. Conectar em perfil alheio, conforme permissões. Conquistas não são funcionalidade prevista; competências ilustram interesses/dados acadêmicos. |
-| Administração | Navegação acadêmica e métricas de uso | O administrador não herda funções acadêmicas. Painel de métricas é ilustrativo; operações previstas são CDU-38 a 45, conforme o ator responsável. |
-| Acesso | Continuar com Google e pesquisadores | Login externo não foi especificado; autenticação prevista por e-mail e senha. Pesquisador não é perfil adicional. |
-| Todas | Datas, instituições, nomes, quantidades e fotos | Dados demonstrativos, sem comprovação de vínculo ou validação real. A logomarca dos mockups é uma simplificação visual. |
+A interface é uma simulação executável em HTML, CSS e JavaScript, sem dependências externas, com dados fictícios e estado temporário em memória. Para executar, abra `prototipo/index.html` no navegador após clonar ou extrair o repositório. O GitHub exibe o código HTML, não a aplicação; a publicação via GitHub Pages depende de habilitação pelo grupo.
 
-Os wireframes usam os comportamentos previstos no SRS e são a referência estrutural quando houver divergência. Para futura implementação, os mockups devem ser revisados para remover os elementos fora do escopo.
+### Fluxos demonstráveis
+
+1. Feed → traduzir publicação → alternar idioma da interface (português/inglês). A tradução é pré-definida para o exemplo; o original permanece acessível.
+2. Grupos → Criar grupo → informar nome, tema, descrição e ingresso aberto/restrito → confirmar → visualizar novo grupo.
+3. Turmas → turma disponível → solicitar ingresso → alternar para professor no seletor de demonstração → aprovar pedido → voltar ao perfil estudante e consultar participantes.
+4. Mensagens → enviar texto a uma conexão fictícia; explorar perfis e oportunidades.
+5. Professor → Criar turma → preencher os dados e confirmar. Administração → consultar exemplos de autorização docente e denúncia.
+
+O seletor de papel é uma ferramenta de demonstração, não um mecanismo de autenticação. O botão Reiniciar retorna ao estado inicial. As interações não enviam dados a terceiros nem comprovam segurança, persistência ou desempenho de produção.
+
+## Interfaces e rastreabilidade
+
+| Tela | Wireframe | Captura do protótipo | Casos representados |
+| --- | --- | --- | --- |
+| Início | [SVG](wireframes/feed.svg) | [PNG](mockups/feed.png) | CDU-12, CDU-13, CDU-37 |
+| Explorar | [SVG](wireframes/explorar.svg) | [PNG](mockups/explorar.png) | CDU-09, CDU-10, CDU-18, CDU-19, CDU-21 |
+| Mensagens | [SVG](wireframes/mensagens.svg) | [PNG](mockups/mensagens.png) | CDU-11, CDU-37 |
+| Grupos | [SVG](wireframes/grupos.svg) | [PNG](mockups/grupos.png) | CDU-15, CDU-16, CDU-17 |
+| Turmas | [SVG](wireframes/turmas.svg) | [PNG](mockups/turmas.png) | CDU-22 a CDU-25 |
+| Perfil acadêmico | [SVG](wireframes/perfil.svg) | [PNG](mockups/perfil.png) | CDU-05, CDU-06 |
+| Administração | [SVG](wireframes/administracao.svg) | [PNG](mockups/administracao.png) | CDU-39, CDU-43 |
+| Acesso | [SVG](wireframes/acesso.svg) | [PNG](mockups/acesso.png) | CDU-02 (entrada demonstrativa) |
+| Criar grupo | [SVG](wireframes/criar-grupo.svg) | [PNG](mockups/criar-grupo.png) | CDU-15 |
+| Detalhes do grupo | [SVG](wireframes/grupo.svg) | [PNG](mockups/grupo.png) | CDU-15, CDU-17 |
+| Criar turma | [SVG](wireframes/criar-turma.svg) | [PNG](mockups/criar-turma.png) | CDU-22 |
+| Detalhes da turma | [SVG](wireframes/turma.svg) | [PNG](mockups/turma.png) | CDU-23, CDU-24, CDU-25 |
+
+## Escopo visual
+
+As interfaces da P2 foram revisadas após a orientação docente: turmas servem exclusivamente ao agrupamento de pessoas. As telas antigas de atividades e notas foram retiradas; a criação de grupos e de turmas possui fluxo explícito. As imagens atuais são capturas da simulação, não telas de um serviço em produção. A cobertura visual é representativa; o SRS define todos os requisitos, inclusive aqueles não simulados.

@@ -1,22 +1,19 @@
-# Registro de Verificações — UniShare
+# Registro de verificações — UniShare
 
-<p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
+<p align="center"><img src="../assets/logo-unishare.png" alt="UniShare" width="360"></p>
 
-**Data:** 25/11/2026 · Revisão documental 4.1
+**Grupo 5 · Sprint 3 · 30/11/2026**
 
 | Verificação | Resultado | Limite |
 | --- | --- | --- |
-| Inventário do ZIP atual | Realizado | Não inclui mudanças posteriores no GitHub |
-| 10 necessidades e 45 funcionalidades, RFs e CDUs | Conferência automatizada no pacote | Não comprova correção semântica de todos os fluxos |
-| Atores, regras e RNFs referenciados | Conferência automatizada no pacote | Decisões propostas, não homologadas |
-| Associações nos PlantUML modulares | Conferência textual automatizada | Compilador PlantUML não disponível neste ambiente |
-| SVGs e fontes editáveis | Presentes, prévias Graphviz | Fontes PlantUML e prévias não são renderização pelo PlantUML |
-| Links locais Markdown | Conferência automatizada | Não comprova disponibilidade de links externos |
-| Dez mockups e dez wireframes | Presentes; revisão visual das imagens de referência | Wireframes e mockups estáticos; não testam interações |
-| Entrevistas, validação real e testes de produção | Pendentes | Não foram simulados como resultados reais |
+| Catálogo, RF, SRS, backlog, IDs de atores/RN/RNF e associações PlantUML | Script de verificação executado com sucesso | Não comprova a semântica integral ou compilação PlantUML |
+| Referências Markdown locais | Caminhos conferidos pelo script e revisão de referências HTML/Markdown (882 referências locais) | Não verifica disponibilidade externa nem publicação GitHub |
+| Tradução no feed e mudança de idioma | Teste de interação em Chromium aprovado | Tradução de exemplo, sem serviço externo |
+| Criação de grupo | Formulário preenchido e confirmação visual verificada | Estado temporário em memória |
+| Pedido e aprovação de turma | Troca de papel e acesso após aprovação verificados | Sem autenticação ou controle de acesso real |
+| Envio de mensagem | Mensagem demonstrativa exibida | Sem servidor ou destinatário real |
+| Formulário em tela de 390 px | Sem rolagem horizontal no teste | Não equivale à homologação responsiva completa |
 
-Executar `python gestao/verificar-repositorio.py` na raiz do projeto para repetir as verificações estruturais. Ver [revisão](revisao-consistencia.md) e [prototipação](../../prototipo/README.md) para ressalvas.
+Os testes de interface foram realizados com o HTML, CSS, JS e logomarca incorporados em uma página local de teste Chromium devido à restrição de abertura de arquivos no ambiente. Não foram testados GitHub Pages, Firefox ou Edge. As capturas correspondem à interface demonstrativa. 
 
-## Revisão de navegação — ZIP atualizado
-
-Foram restaurados os arquivos ausentes e conferidos 1065 destinos locais em Markdown, incluindo imagens e logomarcas. Resultado: 0 destinos ausentes. A conferência foi feita no pacote local; a publicação e as URLs externas não foram testadas.
+Para repetir a conferência documental: `python gestao/verificar-repositorio.py` na raiz do repositório. Para reprodução manual dos fluxos, consultar [protótipo](../../prototipo/README.md).

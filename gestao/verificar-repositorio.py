@@ -8,10 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 CAT = json.loads((ROOT / 'gestao/catalogo.json').read_text(encoding='utf-8'))
 CASES = CAT['cases']
 errors = []
-assert len(CASES) == 45 and {c['n'] for c in CASES} == set(range(1,46))
+assert len(CASES) == 35 and {c['n'] for c in CASES} == set(range(1,46)) - set(range(26,36))
 actors = CAT['actors']
 vision = (ROOT / 'docs/01-visao-demanda.md').read_text(encoding='utf-8')
-srs = (ROOT / 'docs/srs/SRS-UniShare-v1.1.md').read_text(encoding='utf-8')
+srs = (ROOT / 'docs/srs/SRS-UniShare-v2.0.md').read_text(encoding='utf-8')
 rules = (ROOT / 'docs/requisitos/regras-de-negocio.md').read_text(encoding='utf-8')
 rnf = (ROOT / 'docs/requisitos/requisitos-nao-funcionais.md').read_text(encoding='utf-8')
 rf = (ROOT / 'docs/requisitos/requisitos-funcionais.md').read_text(encoding='utf-8')

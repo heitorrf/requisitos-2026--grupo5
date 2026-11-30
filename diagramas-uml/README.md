@@ -19,7 +19,7 @@ A generalização define comportamentos compartilhados: atores concretos especia
 | M01 — Identidade e Perfis | [SVG](casos-de-uso/M01.svg) | [PlantUML](casos-de-uso/M01.puml) |
 | M02 — Rede Social e Comunicação | [SVG](casos-de-uso/M02.svg) | [PlantUML](casos-de-uso/M02.puml) |
 | M03 — Integração Cultural e Descoberta | [SVG](casos-de-uso/M03.svg) | [PlantUML](casos-de-uso/M03.puml) |
-| M04 — Gestão Acadêmica | [SVG](casos-de-uso/M04.svg) | [PlantUML](casos-de-uso/M04.puml) |
+| M04 — Integração Acadêmica | [SVG](casos-de-uso/M04.svg) | [PlantUML](casos-de-uso/M04.puml) |
 | M05 — Acessibilidade Linguística | [SVG](casos-de-uso/M05.svg) | [PlantUML](casos-de-uso/M05.puml) |
 | M06 — Administração e Moderação | [SVG](casos-de-uso/M06.svg) | [PlantUML](casos-de-uso/M06.puml) |
 
@@ -35,4 +35,4 @@ A generalização define comportamentos compartilhados: atores concretos especia
 
 [PlantUML editável](implantacao/implantacao.puml). Dispositivo do usuário, servidor de aplicação e nó de dados são separados logicamente. Os serviços externos são acessados pelo servidor, nunca por credenciais expostas no navegador. HTTPS é requerido em produção. Os wireframes e mockups estáticos não representam uma implantação de produção.
 
-[Visão](../docs/01-visao-demanda.md) · [SRS](../docs/srs/SRS-UniShare-v1.1.md)
+[Visão](../docs/01-visao-demanda.md) · [SRS](../docs/srs/SRS-UniShare-v2.0.md)

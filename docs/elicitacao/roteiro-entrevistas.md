@@ -14,7 +14,7 @@
 
 ## Objetivo e procedimento
 
-Investigar problemas reais de adaptação, comunicação, colaboração e gestão acadêmica antes de confirmar as funcionalidades. Entrevistas semiestruturadas, de 15 a 25 minutos (estimativa), com estudantes locais, intercambistas, professores e responsável operacional/institucional quando disponível. Perguntar sobre experiências atuais antes de apresentar a solução. Não coletar notas, documentos de identidade, senhas ou conversas privadas. Informar finalidade acadêmica, solicitar consentimento para anotações e anonimizar respostas.
+Investigar problemas reais de adaptação, comunicação, colaboração e integração acadêmica antes de confirmar as funcionalidades. Entrevistas semiestruturadas, de 15 a 25 minutos (estimativa), com estudantes locais, intercambistas, professores e responsável operacional/institucional quando disponível. Perguntar sobre experiências atuais antes de apresentar a solução. Não coletar notas, documentos de identidade, senhas ou conversas privadas. Informar finalidade acadêmica, solicitar consentimento para anotações e anonimizar respostas.
 
 **Abertura:** explicar o objetivo, confirmar participação voluntária e pedir autorização para registrar notas. **Encerramento:** resumir o entendimento, perguntar o que ficou faltando e confirmar se é possível consultar novamente.
 
@@ -26,7 +26,7 @@ Investigar problemas reais de adaptação, comunicação, colaboração e gestã
 2. Onde costuma procurar informações sobre campus, atividades, locais e eventos? O que não encontra facilmente?
 3. Conte uma situação em que o idioma dificultou uma interação acadêmica ou social.
 4. Como conhece estudantes locais e encontra grupos de estudo? O que gostaria de melhorar?
-5. Como acompanha atividades, prazos e materiais? Que informações deveriam permanecer privadas?
+5. Como encontra colegas da sua turma? Que informações deveriam permanecer privadas?
 6. Que ferramenta ou recurso teria feito maior diferença na sua adaptação? Por quê?
 
 ### Estudantes locais (ST-02)
@@ -40,8 +40,8 @@ Investigar problemas reais de adaptação, comunicação, colaboração e gestã
 
 ### Professores (ST-03)
 
-1. Como divulga materiais, atividades e comunicados hoje? Onde estão as dificuldades?
-2. Como acompanha entregas e desempenho de alunos de diferentes turmas?
+1. Como aproxima estudantes locais e intercambistas de suas turmas? Onde estão as dificuldades?
+2. Como organiza a participação de alunos e o contato entre colegas de diferentes turmas?
 3. Como estabelece comunicação com alunos de outros idiomas e professores de outras instituições?
 4. Que informações e permissões deveriam ser restritas a estudantes e professores?
 5. Como deveria ocorrer o ingresso em turma e a comprovação de vínculo docente?

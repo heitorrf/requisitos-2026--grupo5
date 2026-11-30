@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.1 · 25/11/2026**
+**Grupo 5 · Versão 2.0 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -13,6 +13,8 @@
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
 | 25/11/2026 | 1.1 | Referências visuais e situação de prototipação atualizadas; escopo funcional preservado | Grupo 5 — proposta |
 
+| 30/11/2026 | 2.0 | Revisão de escopo após feedback docente; IDs retirados preservados no histórico Git | Grupo 5 |
+
 ## 1. Introdução
 
 ### 1.1 Propósito
@@ -21,7 +23,7 @@ Especificar os requisitos do UniShare para orientar desenvolvimento, modelagem, 
 
 ### 1.2 Escopo
 
-Rede social acadêmica web que facilita integração cultural e colaboração entre estudantes locais, intercambistas e professores. Inclui perfis, comunicação, grupos, guia de adaptação, eventos, recomendações, turmas internas, tradução sob demanda e administração. Não substitui sistemas acadêmicos oficiais, nem inclui pagamento, chamada de vídeo, aplicativo nativo ou tradução multimídia.
+Rede social acadêmica web que facilita integração cultural e colaboração entre estudantes locais, intercambistas e professores. Inclui perfis, comunicação, grupos, guia de adaptação, eventos, recomendações, turmas para agrupamento de pessoas, tradução sob demanda e administração. Não inclui atividades, entregas, notas, materiais ou comunicados exclusivos de turma. Não substitui sistemas acadêmicos oficiais, nem inclui pagamento, chamada de vídeo, aplicativo nativo ou tradução multimídia.
 
 ### 1.3 Definições, acrônimos e abreviações
 
@@ -29,7 +31,7 @@ Consultar [glossário](../requisitos/glossario.md). Identificadores NEC, F, RF, 
 
 ### 1.4 Referências
 
-- [Visão da Demanda 4.1](../01-visao-demanda.md).
+- [Visão da Demanda 5.0](../01-visao-demanda.md).
 - [LAPIS — guia e templates](https://github.com/marcelobezerra-dotcom/Lapis-unifor).
 - Orientações de P1 e P2 apresentadas pelo professor; a referência IEEE 830 é a estrutura solicitada na atividade, não certificação de conformidade normativa.
 
@@ -50,7 +52,7 @@ O UniShare é independente de sistemas institucionais e opera pela web. Navegado
 | M01 — Identidade e Perfis | Cadastrar Conta; Autenticar Usuário; Recuperar Acesso à Conta; Encerrar Sessão; Manter Perfil Acadêmico; Consultar Perfil Acadêmico; Solicitar Perfil Docente; Solicitar Exclusão de Conta | CDU-01 a CDU-08 |
 | M02 — Rede Social e Comunicação | Pesquisar Usuários; Gerenciar Conexões; Trocar Mensagens; Consultar Publicações; Manter Publicação; Interagir com Publicações; Manter Grupo de Estudo; Pesquisar Grupos de Estudo; Participar de Grupo de Estudo | CDU-09 a CDU-17 |
 | M03 — Integração Cultural e Descoberta | Consultar Locais Recomendados; Consultar Eventos e Oportunidades; Divulgar Evento ou Oportunidade; Consultar Recomendações | CDU-18 a CDU-21 |
-| M04 — Gestão Acadêmica | Manter Turma; Consultar Turmas; Solicitar Participação em Turma; Gerenciar Participantes da Turma; Manter Material Acadêmico; Consultar Materiais Acadêmicos; Manter Atividade; Consultar Atividades; Submeter Atividade; Avaliar Entregas; Consultar Desempenho Individual; Acompanhar Desempenho da Turma; Manter Comunicado; Consultar Comunicados | CDU-22 a CDU-35 |
+| M04 — Integração Acadêmica | Manter Turma; Consultar Turmas; Solicitar Participação em Turma; Gerenciar Participantes da Turma | CDU-22 a CDU-25 |
 | M05 — Acessibilidade Linguística | Definir Idioma da Interface; Traduzir Conteúdo Textual | CDU-36 a CDU-37 |
 | M06 — Administração e Moderação | Gerenciar Usuários e Acessos; Analisar Solicitação de Perfil Docente; Manter Catálogo de Locais; Manter Catálogos de Apoio; Denunciar Conteúdo; Tratar Denúncias; Bloquear Usuário; Tratar Solicitação de Exclusão de Conta | CDU-38 a CDU-45 |
 
@@ -70,7 +72,7 @@ O UniShare é independente de sistemas institucionais e opera pela web. Navegado
 | AT-10 | Usuário Autenticado |
 | AT-11 | Candidato a Professor |
 
-Visitante utiliza funções públicas; usuários acadêmicos usam funções sociais; estudantes usam operações de turma e resultados próprios; professores autorizados gerenciam turmas próprias. Candidato docente não herda operações de professor. Administrador atua em governança sem acesso irrestrito a notas ou mensagens. A hierarquia UML abstrai funções comuns; serviços externos são secundários.
+Visitante utiliza funções públicas; usuários acadêmicos usam funções sociais; estudantes usam operações de ingresso e consulta de participantes; professores autorizados gerenciam turmas próprias. Candidato docente não herda operações de professor. Administrador atua em governança sem acesso irrestrito a mensagens privadas. A hierarquia UML abstrai funções comuns; serviços externos são secundários.
 
 ### 2.4 Restrições
 
@@ -82,7 +84,7 @@ Português e inglês inicialmente; serviço de tradução textual e serviço de 
 
 ### 2.6 Requisitos distribuídos por entrega
 
-E1 concentra identidade, rede social, descoberta, idioma e governança. E2 concentra gestão acadêmica. Os dois recortes integram a especificação P2 e não representam implementação concluída. A ordem depende de revisão de valor, risco e capacidade da equipe.
+E1 concentra identidade, rede social, descoberta, idioma e governança. E2 concentra integração acadêmica. Os dois recortes integram a especificação P2 e não representam implementação concluída. A ordem depende de revisão de valor, risco e capacidade da equipe.
 
 ## 3. Requisitos Específicos
 
@@ -93,7 +95,7 @@ E1 concentra identidade, rede social, descoberta, idioma e governança. E2 conce
 | Usuário / navegador | Formulários, feed, busca, conversas, turmas, configurações e administração | Interface responsiva, navegação por teclado e feedback de operações |
 | Serviço de tradução (AT-05) | Texto elegível e idioma de destino; resposta traduzida ou falha | Envio mínimo de dados; original preservado; contrato a definir |
 | Serviço de e-mail (AT-09) | Solicitação de confirmação/recuperação e resposta de entrega/erro | Tokens temporários; sem senha em mensagens ou logs; fornecedor a definir |
-| Persistência interna | Contas, perfis, conexões, publicações, grupos, catálogos, turmas, entregas, notas e auditoria | Não é ator externo; autorização, integridade e retenção |
+| Persistência interna | Contas, perfis, conexões, publicações, grupos, catálogos, turmas, vínculos e auditoria | Não é ator externo; autorização, integridade e retenção |
 
 ### 3.2 Requisitos funcionais e casos de uso
 
@@ -399,33 +401,33 @@ O sistema deverá oferecer aos atores autorizados a capacidade de receber sugest
 
 **Restrições:** RN-10, RN-11; RNF-01, RNF-12, RNF-20. **Fluxos detalhados:** [CDU-21](../casos-de-uso/M03/CDU-21.md).
 
-#### M04 — Gestão Acadêmica
+#### M04 — Integração Acadêmica
 
 ##### RF-22 — Manter Turma
 
 O sistema deverá oferecer aos atores autorizados a capacidade de criar, editar e encerrar turmas próprias.
 
-**Atores:** AT-03 · **Origem:** NEC-07 / F-22 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
+**Atores:** AT-03 · **Origem:** NEC-07 / F-22 · **Prioridade:** Essencial · **Entrega:** E2 — integração acadêmica.
 
 **Comportamento principal:** O professor autorizado seleciona criar turma. O sistema apresenta campos de nome, instituição, disciplina, período e descrição. O professor preenche e confirma. O sistema registra turma sob responsabilidade do professor e apresenta sua área de gestão.
 
-**Resultado:** Turma criada, editada ou encerrada; encerramento impede novas entregas e ingressos.
+**Resultado:** Turma criada, editada ou encerrada; encerramento impede novos ingressos.
 
 **Critério de aceitação:** Professor autorizado cria turma; candidato pendente não possui essa permissão.
 
-**Restrições:** RN-02, RN-06, RN-15; RNF-08, RNF-05, RNF-12. **Fluxos detalhados:** [CDU-22](../casos-de-uso/M04/CDU-22.md).
+**Restrições:** RN-02, RN-06; RNF-08, RNF-05, RNF-12. **Fluxos detalhados:** [CDU-22](../casos-de-uso/M04/CDU-22.md).
 
 ##### RF-23 — Consultar Turmas
 
 O sistema deverá oferecer aos atores autorizados a capacidade de visualizar turmas acessíveis e respectivos dados.
 
-**Atores:** AT-08, AT-03 · **Origem:** NEC-07 / F-23 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
+**Atores:** AT-08, AT-03 · **Origem:** NEC-07 / F-23 · **Prioridade:** Essencial · **Entrega:** E2 — integração acadêmica.
 
 **Comportamento principal:** O usuário abre turmas. O sistema apresenta turmas próprias para professor ou turmas disponíveis e vínculos para estudante. O usuário seleciona uma turma. O sistema apresenta somente informações públicas ou informações da turma autorizadas para seu vínculo.
 
 **Resultado:** Nenhum vínculo criado pela consulta.
 
-**Critério de aceitação:** Estudante não inscrito não visualiza materiais privados; professor vê suas turmas.
+**Critério de aceitação:** Estudante não inscrito não visualiza a lista privada de participantes; professor vê suas turmas.
 
 **Restrições:** RN-06; RNF-01, RNF-08, RNF-10. **Fluxos detalhados:** [CDU-23](../casos-de-uso/M04/CDU-23.md).
 
@@ -433,13 +435,13 @@ O sistema deverá oferecer aos atores autorizados a capacidade de visualizar tur
 
 O sistema deverá oferecer aos atores autorizados a capacidade de solicitar ingresso em turma ou cancelar pedido pendente.
 
-**Atores:** AT-08 · **Origem:** NEC-07 / F-24 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
+**Atores:** AT-08 · **Origem:** NEC-07 / F-24 · **Prioridade:** Essencial · **Entrega:** E2 — integração acadêmica.
 
 **Comportamento principal:** O estudante seleciona uma turma aberta a ingressos ou informa convite. O sistema apresenta dados da turma e verifica elegibilidade. O estudante confirma a solicitação. O sistema registra pedido pendente e informa que aguarda decisão do professor.
 
 **Resultado:** Pedido pendente sem acesso privado até aprovação.
 
-**Critério de aceitação:** Solicitar ingresso não libera materiais; autorização depende do CDU-25.
+**Critério de aceitação:** Solicitar ingresso não libera a lista de participantes; autorização depende do CDU-25.
 
 **Restrições:** RN-06; RNF-08, RNF-12. **Fluxos detalhados:** [CDU-24](../casos-de-uso/M04/CDU-24.md).
 
@@ -447,155 +449,15 @@ O sistema deverá oferecer aos atores autorizados a capacidade de solicitar ingr
 
 O sistema deverá oferecer aos atores autorizados a capacidade de autorizar ou recusar ingresso e gerenciar participantes de turmas próprias.
 
-**Atores:** AT-03 · **Origem:** NEC-07 / F-25 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
+**Atores:** AT-03 · **Origem:** NEC-07 / F-25 · **Prioridade:** Essencial · **Entrega:** E2 — integração acadêmica.
 
 **Comportamento principal:** O professor abre os participantes de uma turma própria. O sistema apresenta vínculos ativos e pedidos pendentes. O professor seleciona pedido e autoriza a participação. O sistema registra decisão, ativa o vínculo e atualiza as permissões de acesso à turma.
 
 **Resultado:** Vínculo ativo, recusado ou revogado, com histórico.
 
-**Critério de aceitação:** Somente responsável autorizado decide ingresso; estudante aprovado pode consultar materiais.
+**Critério de aceitação:** Somente responsável autorizado decide ingresso; estudante aprovado pode consultar os participantes da turma.
 
 **Restrições:** RN-06; RNF-08, RNF-10, RNF-18. **Fluxos detalhados:** [CDU-25](../casos-de-uso/M04/CDU-25.md).
-
-##### RF-26 — Manter Material Acadêmico
-
-O sistema deverá oferecer aos atores autorizados a capacidade de publicar, atualizar e retirar materiais de turmas próprias.
-
-**Atores:** AT-03 · **Origem:** NEC-07 / F-26 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O professor seleciona materiais de uma turma própria. O sistema apresenta campos de título, descrição e arquivo ou link. O professor informa material e confirma. O sistema valida permissão e formato, grava e disponibiliza para participantes autorizados.
-
-**Resultado:** Material disponível ou alterado conforme a ação.
-
-**Critério de aceitação:** Aluno autorizado visualiza material; aluno sem vínculo não obtém o arquivo por link direto.
-
-**Restrições:** RN-06, RN-20; RNF-08, RNF-05, RNF-19. **Fluxos detalhados:** [CDU-26](../casos-de-uso/M04/CDU-26.md).
-
-##### RF-27 — Consultar Materiais Acadêmicos
-
-O sistema deverá oferecer aos atores autorizados a capacidade de acessar materiais das turmas autorizadas.
-
-**Atores:** AT-08, AT-03 · **Origem:** NEC-07 / F-27 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O estudante ou professor abre materiais de uma turma acessível. O sistema valida o vínculo e apresenta a lista de materiais. O usuário seleciona um item. O sistema apresenta descrição e disponibiliza o arquivo ou link autorizado.
-
-**Resultado:** Nenhum material é alterado.
-
-**Critério de aceitação:** A consulta e download respeitam as mesmas permissões da turma.
-
-**Restrições:** RN-06, RN-20; RNF-01, RNF-08, RNF-19. **Fluxos detalhados:** [CDU-27](../casos-de-uso/M04/CDU-27.md).
-
-##### RF-28 — Manter Atividade
-
-O sistema deverá oferecer aos atores autorizados a capacidade de criar, atualizar e encerrar tarefas, exercícios e avaliações com prazo.
-
-**Atores:** AT-03 · **Origem:** NEC-07 / F-28 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O professor abre atividades de turma própria. O sistema apresenta campos de título, instruções, prazo, pontuação máxima e forma de entrega. O professor preenche e confirma. O sistema valida prazo, pontuação e autorização, grava e publica a atividade.
-
-**Resultado:** Atividade publicada, atualizada ou encerrada.
-
-**Critério de aceitação:** Atividade com prazo e pontuação válidos é visível aos participantes; encerrada não aceita novas entregas.
-
-**Restrições:** RN-06, RN-15, RN-16; RNF-05, RNF-08, RNF-18. **Fluxos detalhados:** [CDU-28](../casos-de-uso/M04/CDU-28.md).
-
-##### RF-29 — Consultar Atividades
-
-O sistema deverá oferecer aos atores autorizados a capacidade de acessar orientações, prazos e situação das atividades.
-
-**Atores:** AT-08, AT-03 · **Origem:** NEC-07 / F-29 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O usuário abre atividades de turma acessível. O sistema valida vínculo e apresenta atividades com prazo e estado. O usuário seleciona atividade. O sistema apresenta instruções e estado da entrega própria, ou visão de gestão para professor responsável.
-
-**Resultado:** Nenhuma atividade ou entrega alterada.
-
-**Critério de aceitação:** Estudante visualiza apenas o estado de sua própria entrega; professor acessa as informações de gestão da turma.
-
-**Restrições:** RN-06, RN-07, RN-15; RNF-01, RNF-08, RNF-10. **Fluxos detalhados:** [CDU-29](../casos-de-uso/M04/CDU-29.md).
-
-##### RF-30 — Submeter Atividade
-
-O sistema deverá oferecer aos atores autorizados a capacidade de entregar trabalho e consultar situação de sua entrega.
-
-**Atores:** AT-08 · **Origem:** NEC-08 / F-30 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O estudante abre atividade disponível. O sistema verifica vínculo, prazo e instruções de entrega. O estudante informa resposta ou anexa arquivo permitido e confirma. O sistema valida prazo e conteúdo, grava a entrega e apresenta recibo com data e estado.
-
-**Resultado:** Entrega registrada com data; nenhuma nota atribuída automaticamente.
-
-**Critério de aceitação:** Entrega válida dentro do prazo recebe confirmação; fora do prazo é recusada pela regra inicial.
-
-**Restrições:** RN-06, RN-07, RN-15, RN-20; RNF-05, RNF-08, RNF-19. **Fluxos detalhados:** [CDU-30](../casos-de-uso/M04/CDU-30.md).
-
-##### RF-31 — Avaliar Entregas
-
-O sistema deverá oferecer aos atores autorizados a capacidade de avaliar entregas, atribuir notas dentro da escala da atividade e atualizar feedback.
-
-**Atores:** AT-03 · **Origem:** NEC-08 / F-31 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O professor abre entregas de atividade de turma própria. O sistema verifica responsabilidade e lista entregas autorizadas. O professor seleciona entrega, informa nota e feedback e confirma. O sistema valida faixa de pontuação, grava a avaliação e disponibiliza somente ao estudante avaliado.
-
-**Resultado:** Avaliação registrada ou atualizada; estudante pode consultar a própria.
-
-**Critério de aceitação:** Nota superior à pontuação máxima é rejeitada; avaliação válida aparece apenas para o aluno avaliado e professor responsável.
-
-**Restrições:** RN-07, RN-08, RN-16; RNF-05, RNF-08, RNF-10, RNF-18. **Fluxos detalhados:** [CDU-31](../casos-de-uso/M04/CDU-31.md).
-
-##### RF-32 — Consultar Desempenho Individual
-
-O sistema deverá oferecer aos atores autorizados a capacidade de acessar notas e feedback próprios.
-
-**Atores:** AT-08 · **Origem:** NEC-08 / F-32 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O estudante abre seu desempenho acadêmico. O sistema identifica os vínculos e consulta apenas notas e feedback do próprio estudante. O estudante seleciona turma ou atividade. O sistema apresenta resultados disponíveis, pontuação máxima e estado de avaliação.
-
-**Resultado:** Nenhum resultado é alterado.
-
-**Critério de aceitação:** Usuário não pode obter notas de outro estudante pela interface nem por requisição direta.
-
-**Restrições:** RN-07, RN-08, RN-16; RNF-01, RNF-08, RNF-10. **Fluxos detalhados:** [CDU-32](../casos-de-uso/M04/CDU-32.md).
-
-##### RF-33 — Acompanhar Desempenho da Turma
-
-O sistema deverá oferecer aos atores autorizados a capacidade de consultar resultados individuais e coletivos de turmas próprias.
-
-**Atores:** AT-03 · **Origem:** NEC-08 / F-33 · **Prioridade:** Importante · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O professor abre desempenho de turma própria. O sistema verifica responsabilidade e apresenta lista de atividades, entregas e avaliações. O professor seleciona uma atividade ou estudante. O sistema apresenta os resultados autorizados e resumo de entregas e notas disponíveis, distinguindo ausência de nota.
-
-**Resultado:** Nenhuma avaliação alterada.
-
-**Critério de aceitação:** Resumo coletivo usa somente turma própria e exclui notas não registradas do cálculo da média.
-
-**Restrições:** RN-07, RN-08, RN-16; RNF-01, RNF-08, RNF-10. **Fluxos detalhados:** [CDU-33](../casos-de-uso/M04/CDU-33.md).
-
-##### RF-34 — Manter Comunicado
-
-O sistema deverá oferecer aos atores autorizados a capacidade de publicar, editar e retirar avisos de turmas próprias.
-
-**Atores:** AT-03 · **Origem:** NEC-07 / F-34 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O professor abre comunicados de turma própria. O sistema apresenta formulário de título e texto. O professor preenche e confirma. O sistema registra o comunicado e o apresenta aos participantes autorizados.
-
-**Resultado:** Comunicado criado, editado ou retirado.
-
-**Critério de aceitação:** Participantes da turma veem o aviso; usuários externos à turma não o consultam.
-
-**Restrições:** RN-06; RNF-08, RNF-05, RNF-12. **Fluxos detalhados:** [CDU-34](../casos-de-uso/M04/CDU-34.md).
-
-##### RF-35 — Consultar Comunicados
-
-O sistema deverá oferecer aos atores autorizados a capacidade de visualizar avisos das turmas autorizadas.
-
-**Atores:** AT-08, AT-03 · **Origem:** NEC-07 / F-35 · **Prioridade:** Essencial · **Entrega:** E2 — gestão acadêmica.
-
-**Comportamento principal:** O estudante ou professor abre comunicados de turma acessível. O sistema verifica o vínculo e lista avisos disponíveis. O usuário seleciona um comunicado. O sistema apresenta título, texto, autoria e data.
-
-**Resultado:** Nenhum comunicado é alterado.
-
-**Critério de aceitação:** Aviso privado é acessível somente a participantes autorizados e professor responsável.
-
-**Restrições:** RN-06; RNF-01, RNF-08, RNF-12. **Fluxos detalhados:** [CDU-35](../casos-de-uso/M04/CDU-35.md).
 
 #### M05 — Acessibilidade Linguística
 
@@ -639,7 +501,7 @@ O sistema deverá oferecer aos atores autorizados a capacidade de consultar cont
 
 **Resultado:** Estado da conta atualizado com registro de ação.
 
-**Critério de aceitação:** Conta suspensa não autentica; gestão não disponibiliza mensagens ou notas privadas.
+**Critério de aceitação:** Conta suspensa não autentica; gestão não disponibiliza mensagens privadas.
 
 **Restrições:** RN-01, RN-12; RNF-08, RNF-11, RNF-18. **Fluxos detalhados:** [CDU-38](../casos-de-uso/M06/CDU-38.md).
 
@@ -709,7 +571,7 @@ O sistema deverá oferecer aos atores autorizados a capacidade de analisar evid�
 
 **Resultado:** Denúncia tratada ou mantida pendente; medida e justificativa registradas.
 
-**Critério de aceitação:** Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas ou notas do denunciado.
+**Critério de aceitação:** Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas do denunciado.
 
 **Restrições:** RN-04, RN-12, RN-18; RNF-08, RNF-11, RNF-18. **Fluxos detalhados:** [CDU-43](../casos-de-uso/M06/CDU-43.md).
 
@@ -749,12 +611,12 @@ O sistema deverá oferecer aos atores autorizados a capacidade de executar ou en
 | RNF-02 | Eficiência de desempenho | O sistema deve informar estado de processamento de envio de mensagem e confirmar sucesso somente após persistência pelo servidor. | Induzir atraso e falha; conferir indicação e ausência de confirmação falsa. |
 | RNF-03 | Flexibilidade | Os fluxos principais devem operar nas versões estáveis de Chrome, Firefox e Edge disponíveis no momento da homologação. | Executar roteiro em cada navegador e registrar versão. |
 | RNF-04 | Flexibilidade | Textos fixos da interface devem ser mantidos em recursos de localização separados da lógica; adicionar um idioma não deve exigir alterar regras de negócio. | Inspecionar recursos e adicionar idioma de teste. |
-| RNF-05 | Confiabilidade | Registros de notas, entregas, atividades e materiais só devem ser confirmados após persistência; em falha, manter estado anterior ou registrar falha sem sucesso indevido. | Interromper persistência e verificar integridade. |
+| RNF-05 | Confiabilidade | Registros de grupos, turmas e vínculos só devem ser confirmados após persistência; em falha, manter estado anterior ou registrar falha sem sucesso indevido. | Interromper persistência e verificar integridade. |
 | RNF-06 | Confiabilidade | Falha no envio de mensagem deve ser indicada; repetir uma mesma solicitação não deve criar mensagens duplicadas. | Simular timeout e repetir identificador de envio. |
 | RNF-07 | Segurança | Comunicação entre navegador e servidor deve ocorrer por HTTPS, exceto ambiente local de desenvolvimento. | Inspecionar configuração TLS e redirecionamento de HTTP em homologação. |
 | RNF-08 | Segurança | O servidor deve validar autenticação, perfil, autoria e vínculo com turma/grupo em cada operação restrita; permissão negada não retorna dados privados. | Executar requisições diretas com contas sem permissão e sem sessão. |
 | RNF-09 | Segurança | Senhas devem ser armazenadas por hash específico para senhas com sal individual, nunca em texto simples; credenciais e tokens não devem aparecer em logs. | Inspecionar armazenamento e logs de teste. |
-| RNF-10 | Privacidade | Notas, feedback, entregas e mensagens privadas não devem ser disponibilizados a terceiros sem autorização específica definida. | Testar com dois estudantes, professor de outra turma e administrador. |
+| RNF-10 | Privacidade | Listas privadas de participantes e mensagens privadas não devem ser disponibilizados a terceiros sem autorização específica definida. | Testar com dois estudantes, professor de outra turma e administrador. |
 | RNF-11 | Privacidade | O cadastro deve informar finalidade e campos opcionais; dados enviados a serviços externos devem ser mínimos e autorizados; e-mail privado não deve ser exposto em perfis. | Inspecionar telas e payloads de teste; conferir aviso e visibilidade. |
 | RNF-12 | Capacidade de interação | Telas principais devem se adaptar a 360, 768 e 1920 px sem rolagem horizontal do conteúdo principal. | Testar cada largura no navegador. |
 | RNF-13 | Capacidade de interação | Navegação, formulários e ações essenciais devem ser operáveis por teclado, com foco visível, rótulos acessíveis e contraste mínimo de 4,5:1 para texto normal. | Executar teste manual de teclado e verificar contraste. |
@@ -762,8 +624,8 @@ O sistema deverá oferecer aos atores autorizados a capacidade de executar ou en
 | RNF-15 | Capacidade de interação | Textos traduzidos devem indicar que são traduções automáticas e oferecer opção de ver original; falhas devem manter original acessível. | Solicitar tradução e simular serviço indisponível. |
 | RNF-16 | Manutenibilidade | Os seis módulos funcionais devem ter responsabilidades identificáveis, com integração a tradução e e-mail isolada por interfaces de serviço. | Inspecionar arquitetura e substituir adaptador em teste. |
 | RNF-17 | Segurança | Tokens de confirmação e recuperação devem ser de uso único e expirar, respectivamente, em até 24 h e 30 min; sessões devem ser invalidadas no logout, redefinição de senha ou suspensão. | Testar token vencido, reutilizado e tentativa de sessão revogada. |
-| RNF-18 | Segurança | Ações administrativas e mudanças de nota devem registrar identificador do agente, data, operação, entidade e justificativa quando exigida; o registro não inclui segredos nem conteúdo privado desnecessário. | Executar ação e inspecionar trilha de auditoria. |
-| RNF-19 | Segurança / capacidade | Anexos de materiais e entregas devem aceitar PDF, PNG, JPEG e TXT de até 10 MB por arquivo, validar tipo e tamanho no servidor e impedir execução direta de arquivo enviado. | Submeter arquivos válidos, maiores que o limite e de tipo não permitido. |
+| RNF-18 | Segurança | Ações administrativas e mudanças de vínculo devem registrar identificador do agente, data, operação, entidade e justificativa quando exigida; o registro não inclui segredos nem conteúdo privado desnecessário. | Executar ação e inspecionar trilha de auditoria. |
+| RNF-19 | Segurança / capacidade | Anexos de publicações devem aceitar PDF, PNG, JPEG e TXT de até 10 MB por arquivo, validar tipo e tamanho no servidor e impedir execução direta de arquivo enviado. | Submeter arquivos válidos, maiores que o limite e de tipo não permitido. |
 | RNF-20 | Confiabilidade | Itens de catálogo e divulgações devem registrar origem ou referência quando disponível, data de atualização e estado ativo/retirado. | Criar, atualizar e retirar item; verificar consulta e metadados. |
 | RNF-21 | Confiabilidade / desempenho | Se serviço de tradução não responder em até 10 s, o sistema deve informar indisponibilidade, preservar original e permitir nova tentativa. | Simular atraso e erro do serviço. |
 | RNF-22 | Privacidade / confiabilidade | O sistema deve permitir registrar o tratamento de pedidos de exclusão e justificativas de retenção; o prazo de retenção será definido em política aprovada antes de implantação com dados reais. | Simular pedido, falha de processamento e conclusão; verificar estado e registro. |
@@ -777,17 +639,13 @@ O sistema deverá oferecer aos atores autorizados a capacidade de executar ou en
 | RN-03 | O destinatário aceita a conexão | Uma conexão só é criada após aceitação do destinatário; novas mensagens diretas exigem conexão ativa e ausência de bloqueio. |
 | RN-04 | O autor mantém suas publicações | Somente o autor edita ou exclui publicações e comentários próprios; retirada por moderação constitui ação separada, justificada e registrada. |
 | RN-05 | O responsável administra o grupo | O criador ou responsável autorizado gerencia dados e membros do grupo. Grupo aberto admite ingresso direto; grupo restrito exige aprovação do responsável; grupo encerrado não admite novos membros. |
-| RN-06 | O professor responsável autoriza o ingresso | O estudante só acessa materiais, atividades e comunicados privados quando possui vínculo ativo com a turma; somente professor responsável autoriza ou revoga participação. |
-| RN-07 | A plataforma restringe resultados acadêmicos | Estudante consulta suas próprias entregas, notas e feedback; professor consulta os resultados das turmas sob sua responsabilidade. |
-| RN-08 | O UniShare mantém notas internas | Notas são registros internos da plataforma; não equivalem a notas oficiais, matrícula ou histórico institucional. |
+| RN-06 | O professor responsável autoriza o ingresso | O estudante só acessa a lista privada de participantes quando possui vínculo ativo com a turma; somente professor responsável autoriza ou revoga participação. |
 | RN-09 | A tradução preserva o original | A tradução é sob demanda, apenas de texto acessível e elegível; original não é sobrescrito. Em falha, continua legível. |
 | RN-10 | O sistema recomenda conteúdo por afinidade | Recomendações consideram áreas, interesses e referências ativas; sem dados suficientes, apresenta sugestões gerais ou lista vazia. |
 | RN-11 | O responsável mantém os conteúdos de descoberta | Professores mantêm apenas divulgações próprias; administradores mantêm locais, orientações e catálogos de apoio. Itens retirados não aparecem na consulta padrão. |
-| RN-12 | A administração registra ações sensíveis | Concessão de perfil, suspensão, moderação e exclusão exigem autorização e registro de ator, instante, motivo e resultado. Não há acesso administrativo irrestrito a notas ou conversas. |
+| RN-12 | A administração registra ações sensíveis | Concessão de perfil, suspensão, moderação e exclusão exigem autorização e registro de ator, instante, motivo e resultado. Não há acesso administrativo irrestrito a conversas privadas. |
 | RN-13 | A plataforma confirma a posse do e-mail | Confirmação e recuperação utilizam tokens de uso único e temporários; posse de e-mail não comprova vínculo docente. Conta não confirmada não inicia sessão. |
 | RN-14 | A plataforma trata pedidos de exclusão | Após solicitação confirmada, exclusão ou anonimização respeita retenção justificada e direitos de terceiros; conta é encerrada somente no processamento autorizado. A política de retenção deve ser aprovada antes de uso real. |
-| RN-15 | A atividade define o prazo de entrega | Uma atividade possui prazo e pontuação máxima positiva; somente turma ativa e atividade aberta aceitam entrega até o prazo. Substituição, se habilitada, mantém versões anteriores. |
-| RN-16 | A avaliação respeita a pontuação da atividade | A nota registrada pertence ao intervalo de zero à pontuação máxima. Atualização exige justificativa; ausência de nota não equivale a zero. Média coletiva considera apenas notas registradas. |
 | RN-17 | O bloqueio encerra interações diretas | Bloqueio encerra conexão ativa e pedidos pendentes e impede novas mensagens ou solicitações diretas entre os envolvidos. Histórico previamente autorizado não é apagado; desbloqueio não restaura conexão automaticamente. |
 | RN-18 | O denunciante referencia conteúdo acessível | Denúncia registra motivo e evidência acessível ao denunciante; administrador trata apenas dados necessários e identidade do denunciante não é exibida ao denunciado. |
 | RN-19 | O usuário controla a visibilidade do perfil | Dados opcionais respeitam configuração de visibilidade; e-mail e dados acadêmicos privados não são publicados por padrão. |
@@ -803,12 +661,10 @@ O sistema deverá oferecer aos atores autorizados a capacidade de executar ou en
 | Publicação, comentário, grupo | Autor, texto, escopo, estado, membros e responsável |
 | Local, orientação, evento e referência | Título, categoria, fonte, descrição, datas, estado e autor responsável |
 | Turma e vínculo | Professor responsável, estudante, estado do ingresso e período |
-| Material, atividade, comunicado | Turma, autoria, conteúdo, estado; atividade tem prazo e pontuação máxima |
-| Entrega e avaliação | Estudante, atividade, data, versão, nota, feedback e histórico; acesso individual |
 | Denúncia e auditoria | Referência, motivo, estado, agente e decisão; evidência mínima autorizada |
 
 Trata-se de requisitos lógicos, não esquema físico definitivo. Retenção e minimização devem ser validadas antes de implantação real.
 
 ### 3.6 Validação e rastreabilidade
 
-Ver [matriz de rastreabilidade](../validacao/matriz-rastreabilidade.md), [revisão de consistência](../validacao/revisao-consistencia.md), [diagramas](../../diagramas-uml/README.md) e [wireframes e mockups](../../prototipo/README.md). Os critérios de aceitação são propostas verificáveis para futura implementação. Os mockups e wireframes são imagens estáticas e demonstram apenas a estrutura e cenários representativos, não navegação, execução ou RNFs de produção. A exigência de protótipo navegável consta no enunciado original; sua dispensa deve ser confirmada.
+Ver [matriz de rastreabilidade](../validacao/matriz-rastreabilidade.md), [revisão de consistência](../validacao/revisao-consistencia.md), [diagramas](../../diagramas-uml/README.md) e [wireframes e mockups](../../prototipo/README.md). Os critérios de aceitação são propostas verificáveis para futura implementação. O protótipo navegável simula fluxos selecionados com dados fictícios, sem backend ou comprovação de RNFs de produção.

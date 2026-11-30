@@ -9,6 +9,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## 1. Nome do Caso de Uso
 
@@ -72,17 +73,19 @@ Média — estimativa a validar.
 
 ## 13. Interface Visual
 
+[Fluxo demonstrativo](../../../prototipo/index.html#turma).
+
 Referência visual: [Turmas](../../../prototipo/mockups/turmas.png). Consultar [wireframes, cobertura e ressalvas](../../../prototipo/README.md). As imagens ilustram o contexto da funcionalidade; não comprovam execução, permissões ou fluxos alternativos.
 
 ## 14. Observações e critério de aceitação
 
-**Aceitação:** Solicitar ingresso não libera materiais; autorização depende do CDU-25.
+**Aceitação:** Solicitar ingresso não libera a lista de participantes; autorização depende do CDU-25.
 
 **Regras relacionadas:** [RN-06](../../requisitos/regras-de-negocio.md#rn-06)
 
 ## 15. Referências
 
-- [Visão 4.1](../../01-visao-demanda.md): NEC-07 / F-24.
+- [Visão 5.0](../../01-visao-demanda.md): NEC-07 / F-24.
 - [Requisitos funcionais](../../requisitos/requisitos-funcionais.md): RF-24.
 - [Glossário](../../requisitos/glossario.md).
 - [Diagrama M04](../../../diagramas-uml/casos-de-uso/M04.svg).

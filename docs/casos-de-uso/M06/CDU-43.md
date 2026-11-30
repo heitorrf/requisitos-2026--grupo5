@@ -9,6 +9,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## 1. Nome do Caso de Uso
 
@@ -76,13 +77,13 @@ Referência visual: [Administração](../../../prototipo/mockups/administracao.p
 
 ## 14. Observações e critério de aceitação
 
-**Aceitação:** Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas ou notas do denunciado.
+**Aceitação:** Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas do denunciado.
 
 **Regras relacionadas:** [RN-04](../../requisitos/regras-de-negocio.md#rn-04), [RN-12](../../requisitos/regras-de-negocio.md#rn-12), [RN-18](../../requisitos/regras-de-negocio.md#rn-18)
 
 ## 15. Referências
 
-- [Visão 4.1](../../01-visao-demanda.md): NEC-10 / F-43.
+- [Visão 5.0](../../01-visao-demanda.md): NEC-10 / F-43.
 - [Requisitos funcionais](../../requisitos/requisitos-funcionais.md): RF-43.
 - [Glossário](../../requisitos/glossario.md).
 - [Diagrama M06](../../../diagramas-uml/casos-de-uso/M06.svg).

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -11,6 +11,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## Objetivo
 
@@ -18,9 +19,9 @@ Identificar públicos afetados, responsáveis, interesses e capacidade de influe
 
 | ID | Parte interessada | Papel e interesse | Interesse | Influência | Atores | Estratégia de elicitação |
 | --- | --- | --- | --- | --- | --- | --- |
-| ST-01 | Estudantes intercambistas | Beneficiários centrais; adaptação, comunicação e notas próprias | Alto | Alta | AT-02 | Entrevista sobre idioma, campus e integração |
+| ST-01 | Estudantes intercambistas | Beneficiários centrais; adaptação, comunicação e conexão com colegas | Alto | Alta | AT-02 | Entrevista sobre idioma, campus e integração |
 | ST-02 | Estudantes locais | Usuários e apoiadores da integração; colaboração e turmas | Alto | Alta | AT-01 | Entrevista sobre vínculos e grupos |
-| ST-03 | Professores e candidatos | Colaboração, gestão de turmas e autorização docente | Alto | Alta | AT-03, AT-11 | Entrevista sobre turmas, notas e verificação |
+| ST-03 | Professores e candidatos | Colaboração, gestão de turmas e autorização docente | Alto | Alta | AT-03, AT-11 | Entrevista sobre turmas, integração e verificação |
 | ST-04 | Instituições de ensino | Beneficiárias indiretas; eventual autorização institucional | Alto | Alta | Não é ator operacional | Consulta a representante, se disponível |
 | ST-05 | Grupo 5 | Equipe responsável por documentação e solução | Alto | Alta | Não é ator por esse papel | Revisão do catálogo e prioridades |
 | ST-06 | Administração da plataforma | Segurança, concessão docente, catálogos e moderação | Alto | Alta | AT-04 | Entrevista sobre critérios, privacidade e operação |

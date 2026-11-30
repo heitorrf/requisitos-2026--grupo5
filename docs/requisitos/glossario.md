@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -11,6 +11,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 | Termo | Definição |
 | --- | --- |
@@ -24,11 +25,7 @@
 | Administrador | Responsável operacional com permissões restritas. |
 | Conexão | Vínculo aceito pelos dois usuários. |
 | Grupo de estudo | Espaço de colaboração social aberto ou restrito. |
-| Turma | Espaço acadêmico gerido por professor autorizado. |
-| Atividade | Tarefa de turma com instruções, prazo e pontuação máxima. |
-| Entrega | Resposta submetida pelo estudante a uma atividade. |
-| Nota interna | Resultado acadêmico registrado no UniShare, sem validade oficial. |
-| Comunicado | Aviso vinculado à turma. |
+| Turma | Agrupamento de pessoas por contexto acadêmico, gerido por professor autorizado. |
 | Feed | Lista de publicações acessíveis. |
 | Guia de adaptação | Catálogo de orientações, locais, serviços e pontos turísticos. |
 | Oportunidade | Divulgação de evento, vaga, projeto ou atividade acadêmica. |
@@ -41,4 +38,4 @@
 | SRS | Especificação de Requisitos de Software. |
 | Wireframe | Representação de baixa fidelidade da disposição e organização dos elementos da interface. |
 | Mockup | Representação estática de alta fidelidade da interface; não executa fluxos. |
-| Protótipo navegável | Simulação interativa de interface e comportamento; não integra o pacote estático. |
+| Protótipo navegável | Simulação interativa de interface e comportamento, sem backend. |

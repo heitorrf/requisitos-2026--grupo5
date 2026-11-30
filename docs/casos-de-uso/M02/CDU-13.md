@@ -9,6 +9,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## 1. Nome do Caso de Uso
 
@@ -82,7 +83,7 @@ Referência visual: [Feed e publicações](../../../prototipo/mockups/feed.png).
 
 ## 15. Referências
 
-- [Visão 4.1](../../01-visao-demanda.md): NEC-03 / F-13.
+- [Visão 5.0](../../01-visao-demanda.md): NEC-03 / F-13.
 - [Requisitos funcionais](../../requisitos/requisitos-funcionais.md): RF-13.
 - [Glossário](../../requisitos/glossario.md).
 - [Diagrama M02](../../../diagramas-uml/casos-de-uso/M02.svg).

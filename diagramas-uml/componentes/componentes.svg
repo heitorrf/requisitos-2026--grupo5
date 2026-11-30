@@ -83,17 +83,17 @@
 <!-- M04 -->
 <g id="node6" class="node">
 <title>M04</title>
-<polygon fill="#f4f7fc" stroke="#354c75" points="669,-194 550,-194 550,-190 546,-190 546,-186 550,-186 550,-166 546,-166 546,-162 550,-162 550,-158 669,-158 669,-194"/>
-<polyline fill="none" stroke="#354c75" points="550,-190 554,-190 554,-186 550,-186 "/>
-<polyline fill="none" stroke="#354c75" points="550,-166 554,-166 554,-162 550,-162 "/>
+<polygon fill="#f4f7fc" stroke="#354c75" points="679,-194 540,-194 540,-190 536,-190 536,-186 540,-186 540,-166 536,-166 536,-162 540,-162 540,-158 679,-158 679,-194"/>
+<polyline fill="none" stroke="#354c75" points="540,-190 544,-190 544,-186 540,-186 "/>
+<polyline fill="none" stroke="#354c75" points="540,-166 544,-166 544,-162 540,-162 "/>
 <text text-anchor="middle" x="609.5" y="-179.2" font-family="DejaVu Sans" font-size="11.00">M04</text>
-<text text-anchor="middle" x="609.5" y="-167.2" font-family="DejaVu Sans" font-size="11.00">Gestão Acadêmica</text>
+<text text-anchor="middle" x="609.5" y="-167.2" font-family="DejaVu Sans" font-size="11.00">Integração Acadêmica</text>
 </g>
 <!-- UI&#45;&gt;M04 -->
 <g id="edge8" class="edge">
 <title>UI&#45;&gt;M04</title>
-<path fill="none" stroke="#64748b" d="M196.12,-181.41C276.49,-180.35 444.87,-178.15 539.74,-176.9"/>
-<polygon fill="#64748b" stroke="#64748b" points="539.85,-180.4 549.81,-176.77 539.76,-173.4 539.85,-180.4"/>
+<path fill="none" stroke="#64748b" d="M196.12,-181.41C273.66,-180.39 433.13,-178.3 529.46,-177.04"/>
+<polygon fill="#64748b" stroke="#64748b" points="529.78,-180.53 539.73,-176.9 529.68,-173.53 529.78,-180.53"/>
 </g>
 <!-- M05 -->
 <g id="node7" class="node">
@@ -182,14 +182,14 @@
 <!-- M04&#45;&gt;M01 -->
 <g id="edge16" class="edge">
 <title>M04&#45;&gt;M01</title>
-<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M669.06,-191.22C682.26,-194.88 696.16,-198.92 709,-203 745.04,-214.45 753.66,-218.53 789,-232 801.49,-236.76 814.87,-242.02 827.47,-247.04"/>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M679.06,-194.03C689.14,-196.9 699.37,-199.94 709,-203 745.04,-214.45 753.66,-218.53 789,-232 801.49,-236.76 814.87,-242.02 827.47,-247.04"/>
 <polygon fill="#64748b" stroke="#64748b" points="826.33,-250.36 836.92,-250.83 828.94,-243.86 826.33,-250.36"/>
 <text text-anchor="middle" x="760" y="-235" font-family="DejaVu Sans" font-size="10.00">autorização</text>
 </g>
 <!-- M04&#45;&gt;P -->
 <g id="edge9" class="edge">
 <title>M04&#45;&gt;P</title>
-<path fill="none" stroke="#64748b" d="M669.07,-163.03C682.39,-159.39 696.35,-155.04 709,-150 719.35,-145.88 720.21,-140.75 731,-138 783.6,-124.59 927.23,-139.16 1019.57,-150.73"/>
+<path fill="none" stroke="#64748b" d="M679.02,-160.21C689.2,-157.2 699.47,-153.79 709,-150 719.35,-145.88 720.21,-140.75 731,-138 783.6,-124.59 927.23,-139.16 1019.57,-150.73"/>
 <polygon fill="#64748b" stroke="#64748b" points="1019.37,-154.24 1029.73,-152.02 1020.25,-147.29 1019.37,-154.24"/>
 </g>
 <!-- M05&#45;&gt;M01 -->

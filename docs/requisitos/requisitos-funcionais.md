@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/logo-unishare.png" alt="Logomarca UniShare" width="360"></p>
 
-**Grupo 5 · Versão 1.0 · 25/11/2026**
+**Grupo 5 · Versão 1.1 · 30/11/2026**
 
 > Proposta acadêmica para revisão; não representa validação por usuários reais.
 
@@ -11,6 +11,7 @@
 | Data | Versão | Descrição | Autor |
 | --- | --- | --- | --- |
 | 25/11/2026 | 1.0 | Consolidação e alinhamento com a visão 4.0 | Grupo 5 — proposta |
+| 30/11/2026 | 1.1 | Ajustes de escopo e referências da Sprint 3 | Grupo 5 |
 
 ## Especificação
 
@@ -52,24 +53,14 @@ Cada RF mantém correspondência numérica com a funcionalidade F e o CDU. Os co
 | RF-20 | O sistema deverá oferecer aos atores autorizados a capacidade de cadastrar, atualizar e retirar divulgações próprias. | NEC-05 / F-20 | AT-03 | Essencial | [CDU-20](../casos-de-uso/M03/CDU-20.md) | Professor divulga evento com período válido; outro professor não pode editar a divulgação sem autorização. |
 | RF-21 | O sistema deverá oferecer aos atores autorizados a capacidade de receber sugestões de livros, aulas, cursos, conteúdos e eventos por área e interesses. | NEC-06 / F-21 | AT-07 | Importante | [CDU-21](../casos-de-uso/M03/CDU-21.md) | Perfis com áreas distintas recebem sugestões coerentes com as categorias cadastradas. |
 
-### M04 — Gestão Acadêmica
+### M04 — Integração Acadêmica
 
 | RF | Requisito funcional | Origem | Atores | Prioridade | CDU | Critério de aceitação |
 | --- | --- | --- | --- | --- | --- | --- |
 | RF-22 | O sistema deverá oferecer aos atores autorizados a capacidade de criar, editar e encerrar turmas próprias. | NEC-07 / F-22 | AT-03 | Essencial | [CDU-22](../casos-de-uso/M04/CDU-22.md) | Professor autorizado cria turma; candidato pendente não possui essa permissão. |
-| RF-23 | O sistema deverá oferecer aos atores autorizados a capacidade de visualizar turmas acessíveis e respectivos dados. | NEC-07 / F-23 | AT-08, AT-03 | Essencial | [CDU-23](../casos-de-uso/M04/CDU-23.md) | Estudante não inscrito não visualiza materiais privados; professor vê suas turmas. |
-| RF-24 | O sistema deverá oferecer aos atores autorizados a capacidade de solicitar ingresso em turma ou cancelar pedido pendente. | NEC-07 / F-24 | AT-08 | Essencial | [CDU-24](../casos-de-uso/M04/CDU-24.md) | Solicitar ingresso não libera materiais; autorização depende do CDU-25. |
-| RF-25 | O sistema deverá oferecer aos atores autorizados a capacidade de autorizar ou recusar ingresso e gerenciar participantes de turmas próprias. | NEC-07 / F-25 | AT-03 | Essencial | [CDU-25](../casos-de-uso/M04/CDU-25.md) | Somente responsável autorizado decide ingresso; estudante aprovado pode consultar materiais. |
-| RF-26 | O sistema deverá oferecer aos atores autorizados a capacidade de publicar, atualizar e retirar materiais de turmas próprias. | NEC-07 / F-26 | AT-03 | Essencial | [CDU-26](../casos-de-uso/M04/CDU-26.md) | Aluno autorizado visualiza material; aluno sem vínculo não obtém o arquivo por link direto. |
-| RF-27 | O sistema deverá oferecer aos atores autorizados a capacidade de acessar materiais das turmas autorizadas. | NEC-07 / F-27 | AT-08, AT-03 | Essencial | [CDU-27](../casos-de-uso/M04/CDU-27.md) | A consulta e download respeitam as mesmas permissões da turma. |
-| RF-28 | O sistema deverá oferecer aos atores autorizados a capacidade de criar, atualizar e encerrar tarefas, exercícios e avaliações com prazo. | NEC-07 / F-28 | AT-03 | Essencial | [CDU-28](../casos-de-uso/M04/CDU-28.md) | Atividade com prazo e pontuação válidos é visível aos participantes; encerrada não aceita novas entregas. |
-| RF-29 | O sistema deverá oferecer aos atores autorizados a capacidade de acessar orientações, prazos e situação das atividades. | NEC-07 / F-29 | AT-08, AT-03 | Essencial | [CDU-29](../casos-de-uso/M04/CDU-29.md) | Estudante visualiza apenas o estado de sua própria entrega; professor acessa as informações de gestão da turma. |
-| RF-30 | O sistema deverá oferecer aos atores autorizados a capacidade de entregar trabalho e consultar situação de sua entrega. | NEC-08 / F-30 | AT-08 | Essencial | [CDU-30](../casos-de-uso/M04/CDU-30.md) | Entrega válida dentro do prazo recebe confirmação; fora do prazo é recusada pela regra inicial. |
-| RF-31 | O sistema deverá oferecer aos atores autorizados a capacidade de avaliar entregas, atribuir notas dentro da escala da atividade e atualizar feedback. | NEC-08 / F-31 | AT-03 | Essencial | [CDU-31](../casos-de-uso/M04/CDU-31.md) | Nota superior à pontuação máxima é rejeitada; avaliação válida aparece apenas para o aluno avaliado e professor responsável. |
-| RF-32 | O sistema deverá oferecer aos atores autorizados a capacidade de acessar notas e feedback próprios. | NEC-08 / F-32 | AT-08 | Essencial | [CDU-32](../casos-de-uso/M04/CDU-32.md) | Usuário não pode obter notas de outro estudante pela interface nem por requisição direta. |
-| RF-33 | O sistema deverá oferecer aos atores autorizados a capacidade de consultar resultados individuais e coletivos de turmas próprias. | NEC-08 / F-33 | AT-03 | Importante | [CDU-33](../casos-de-uso/M04/CDU-33.md) | Resumo coletivo usa somente turma própria e exclui notas não registradas do cálculo da média. |
-| RF-34 | O sistema deverá oferecer aos atores autorizados a capacidade de publicar, editar e retirar avisos de turmas próprias. | NEC-07 / F-34 | AT-03 | Essencial | [CDU-34](../casos-de-uso/M04/CDU-34.md) | Participantes da turma veem o aviso; usuários externos à turma não o consultam. |
-| RF-35 | O sistema deverá oferecer aos atores autorizados a capacidade de visualizar avisos das turmas autorizadas. | NEC-07 / F-35 | AT-08, AT-03 | Essencial | [CDU-35](../casos-de-uso/M04/CDU-35.md) | Aviso privado é acessível somente a participantes autorizados e professor responsável. |
+| RF-23 | O sistema deverá oferecer aos atores autorizados a capacidade de visualizar turmas acessíveis e respectivos dados. | NEC-07 / F-23 | AT-08, AT-03 | Essencial | [CDU-23](../casos-de-uso/M04/CDU-23.md) | Estudante não inscrito não visualiza a lista privada de participantes; professor vê suas turmas. |
+| RF-24 | O sistema deverá oferecer aos atores autorizados a capacidade de solicitar ingresso em turma ou cancelar pedido pendente. | NEC-07 / F-24 | AT-08 | Essencial | [CDU-24](../casos-de-uso/M04/CDU-24.md) | Solicitar ingresso não libera a lista de participantes; autorização depende do CDU-25. |
+| RF-25 | O sistema deverá oferecer aos atores autorizados a capacidade de autorizar ou recusar ingresso e gerenciar participantes de turmas próprias. | NEC-07 / F-25 | AT-03 | Essencial | [CDU-25](../casos-de-uso/M04/CDU-25.md) | Somente responsável autorizado decide ingresso; estudante aprovado pode consultar os participantes da turma. |
 
 ### M05 — Acessibilidade Linguística
 
@@ -82,13 +73,17 @@ Cada RF mantém correspondência numérica com a funcionalidade F e o CDU. Os co
 
 | RF | Requisito funcional | Origem | Atores | Prioridade | CDU | Critério de aceitação |
 | --- | --- | --- | --- | --- | --- | --- |
-| RF-38 | O sistema deverá oferecer aos atores autorizados a capacidade de consultar contas e suspender ou restabelecer acesso conforme autorização. | NEC-10 / F-38 | AT-04 | Essencial | [CDU-38](../casos-de-uso/M06/CDU-38.md) | Conta suspensa não autentica; gestão não disponibiliza mensagens ou notas privadas. |
+| RF-38 | O sistema deverá oferecer aos atores autorizados a capacidade de consultar contas e suspender ou restabelecer acesso conforme autorização. | NEC-10 / F-38 | AT-04 | Essencial | [CDU-38](../casos-de-uso/M06/CDU-38.md) | Conta suspensa não autentica; gestão não disponibiliza mensagens privadas. |
 | RF-39 | O sistema deverá oferecer aos atores autorizados a capacidade de autorizar ou recusar solicitação com base em critérios de verificação. | NEC-10 / F-39 | AT-04 | Essencial | [CDU-39](../casos-de-uso/M06/CDU-39.md) | Somente administrador autorizado concede perfil docente; candidato não ganha permissão enquanto pendente. |
 | RF-40 | O sistema deverá oferecer aos atores autorizados a capacidade de cadastrar, atualizar e retirar locais recomendados e orientações do guia. | NEC-05 / F-40 | AT-04 | Essencial | [CDU-40](../casos-de-uso/M06/CDU-40.md) | Somente itens ativos do catálogo aparecem no guia; referência e data permitem avaliar atualidade. |
 | RF-41 | O sistema deverá oferecer aos atores autorizados a capacidade de manter áreas, interesses, categorias e referências de conteúdo para recomendações. | NEC-06 / F-41 | AT-04 | Importante | [CDU-41](../casos-de-uso/M06/CDU-41.md) | Item inativo deixa de aparecer em novas recomendações; categorias não são duplicadas. |
 | RF-42 | O sistema deverá oferecer aos atores autorizados a capacidade de registrar denúncia de conteúdo ou comportamento acessível ao denunciante. | NEC-10 / F-42 | AT-07 | Essencial | [CDU-42](../casos-de-uso/M06/CDU-42.md) | Denúncia válida gera item para moderação e não concede acesso a informações privadas adicionais. |
-| RF-43 | O sistema deverá oferecer aos atores autorizados a capacidade de analisar evidências autorizadas, registrar decisão e aplicar medidas cabíveis. | NEC-10 / F-43 | AT-04 | Essencial | [CDU-43](../casos-de-uso/M06/CDU-43.md) | Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas ou notas do denunciado. |
+| RF-43 | O sistema deverá oferecer aos atores autorizados a capacidade de analisar evidências autorizadas, registrar decisão e aplicar medidas cabíveis. | NEC-10 / F-43 | AT-04 | Essencial | [CDU-43](../casos-de-uso/M06/CDU-43.md) | Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas do denunciado. |
 | RF-44 | O sistema deverá oferecer aos atores autorizados a capacidade de bloquear usuário, encerrar conexão e impedir novas interações diretas; desfazer bloqueio. | NEC-10 / F-44 | AT-07 | Essencial | [CDU-44](../casos-de-uso/M06/CDU-44.md) | Usuário bloqueado não pode enviar novas mensagens; desbloquear não reativa vínculo automaticamente. |
 | RF-45 | O sistema deverá oferecer aos atores autorizados a capacidade de executar ou encaminhar tratamento de dados conforme política de retenção. | NEC-10 / F-45 | AT-04 | Importante | [CDU-45](../casos-de-uso/M06/CDU-45.md) | O pedido não é marcado concluído sem processamento efetivo; retenção deve ser justificada. |
 
-[Visão](../01-visao-demanda.md) · [Regras de negócio](regras-de-negocio.md) · [SRS](../srs/SRS-UniShare-v1.1.md)
+[Visão](../01-visao-demanda.md) · [Regras de negócio](regras-de-negocio.md) · [SRS](../srs/SRS-UniShare-v2.0.md)
+
+## Controle de escopo — Sprint 3
+
+Os identificadores 26 a 35 foram retirados; os 35 identificadores ativos mantêm a numeração anterior. Ver [registro da revisão](../../gestao/entregas-p3.md).

@@ -6,7 +6,7 @@ rectangle "Aplicação UniShare (API)" {
  component "Identidade e Perfis" as M01
  component "Rede Social e Comunicação" as M02
  component "Integração Cultural e Descoberta" as M03
- component "Gestão Acadêmica" as M04
+ component "Integração Acadêmica" as M04
  component "Acessibilidade Linguística" as M05
  component "Administração e Moderação" as M06
  component "Persistência e auditoria" as P

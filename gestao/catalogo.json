@@ -33,9 +33,9 @@
     },
     {
       "id": "M04",
-      "name": "Gestão Acadêmica",
+      "name": "Integração Acadêmica",
       "first": 22,
-      "last": 35
+      "last": 25
     },
     {
       "id": "M05",
@@ -1037,7 +1037,7 @@
         "P4: Dados inválidos, falta de autorização ou falha de gravação: o sistema recusa a operação."
       ],
       "pre": "Perfil docente autorizado.",
-      "post": "Turma criada, editada ou encerrada; encerramento impede novas entregas e ingressos.",
+      "post": "Turma criada, editada ou encerrada; encerramento impede novos ingressos.",
       "accept": "Professor autorizado cria turma; candidato pendente não possui essa permissão.",
       "rnf": [
         "RNF-08",
@@ -1046,12 +1046,11 @@
       ],
       "rules": [
         "RN-02",
-        "RN-06",
-        "RN-15"
+        "RN-06"
       ],
       "freq": "Média",
       "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
+      "phase": "E2 — integração acadêmica",
       "path": "casos-de-uso/M04/CDU-22.md",
       "primary": [
         "AT-03"
@@ -1077,7 +1076,7 @@
         "O sistema apresenta somente informações públicas ou informações da turma autorizadas para seu vínculo."
       ],
       "alt": [
-        "P3: Estudante sem vínculo visualiza informações de ingresso, não materiais e notas.",
+        "P3: Estudante sem vínculo visualiza informações de ingresso, não a lista privada de participantes.",
         "P2: Se não houver turmas, apresenta estado vazio."
       ],
       "exc": [
@@ -1085,7 +1084,7 @@
       ],
       "pre": "Não se aplica.",
       "post": "Nenhum vínculo criado pela consulta.",
-      "accept": "Estudante não inscrito não visualiza materiais privados; professor vê suas turmas.",
+      "accept": "Estudante não inscrito não visualiza a lista privada de participantes; professor vê suas turmas.",
       "rnf": [
         "RNF-01",
         "RNF-08",
@@ -1096,7 +1095,7 @@
       ],
       "freq": "Alta",
       "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
+      "phase": "E2 — integração acadêmica",
       "path": "casos-de-uso/M04/CDU-23.md",
       "primary": [
         "AT-08",
@@ -1132,7 +1131,7 @@
       ],
       "pre": "Turma existente e aberta para ingresso.",
       "post": "Pedido pendente sem acesso privado até aprovação.",
-      "accept": "Solicitar ingresso não libera materiais; autorização depende do CDU-25.",
+      "accept": "Solicitar ingresso não libera a lista de participantes; autorização depende do CDU-25.",
       "rnf": [
         "RNF-08",
         "RNF-12"
@@ -1142,7 +1141,7 @@
       ],
       "freq": "Média",
       "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
+      "phase": "E2 — integração acadêmica",
       "path": "casos-de-uso/M04/CDU-24.md",
       "primary": [
         "AT-08"
@@ -1176,7 +1175,7 @@
       ],
       "pre": "Turma sob responsabilidade do ator; há pedido pendente no cenário principal.",
       "post": "Vínculo ativo, recusado ou revogado, com histórico.",
-      "accept": "Somente responsável autorizado decide ingresso; estudante aprovado pode consultar materiais.",
+      "accept": "Somente responsável autorizado decide ingresso; estudante aprovado pode consultar os participantes da turma.",
       "rnf": [
         "RNF-08",
         "RNF-10",
@@ -1187,479 +1186,9 @@
       ],
       "freq": "Média",
       "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
+      "phase": "E2 — integração acadêmica",
       "path": "casos-de-uso/M04/CDU-25.md",
       "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 26,
-      "f": "F-26",
-      "rf": "RF-26",
-      "cdu": "CDU-26",
-      "name": "Manter Material Acadêmico",
-      "summary": "Publicar, atualizar e retirar materiais de turmas próprias",
-      "nec": "NEC-07",
-      "actors": "AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O professor seleciona materiais de uma turma própria.",
-        "O sistema apresenta campos de título, descrição e arquivo ou link.",
-        "O professor informa material e confirma.",
-        "O sistema valida permissão e formato, grava e disponibiliza para participantes autorizados."
-      ],
-      "alt": [
-        "P1: Professor edita ou retira material próprio; o sistema atualiza sua disponibilidade.",
-        "P3: Cancelamento não altera registros."
-      ],
-      "exc": [
-        "P4: Arquivo fora dos limites ou erro de armazenamento: o sistema não publica o material."
-      ],
-      "pre": "Turma existente sob responsabilidade do professor.",
-      "post": "Material disponível ou alterado conforme a ação.",
-      "accept": "Aluno autorizado visualiza material; aluno sem vínculo não obtém o arquivo por link direto.",
-      "rnf": [
-        "RNF-08",
-        "RNF-05",
-        "RNF-19"
-      ],
-      "rules": [
-        "RN-06",
-        "RN-20"
-      ],
-      "freq": "Média",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-26.md",
-      "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 27,
-      "f": "F-27",
-      "rf": "RF-27",
-      "cdu": "CDU-27",
-      "name": "Consultar Materiais Acadêmicos",
-      "summary": "Acessar materiais das turmas autorizadas",
-      "nec": "NEC-07",
-      "actors": "AT-08, AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O estudante ou professor abre materiais de uma turma acessível.",
-        "O sistema valida o vínculo e apresenta a lista de materiais.",
-        "O usuário seleciona um item.",
-        "O sistema apresenta descrição e disponibiliza o arquivo ou link autorizado."
-      ],
-      "alt": [
-        "P2: Lista vazia: o sistema informa ausência de materiais.",
-        "P3: O usuário consulta apenas a descrição sem abrir o arquivo."
-      ],
-      "exc": [
-        "P4: Arquivo removido, acesso revogado ou falha de carregamento: o sistema informa sem expor o arquivo."
-      ],
-      "pre": "Existe turma com vínculo autorizado ou responsabilidade docente.",
-      "post": "Nenhum material é alterado.",
-      "accept": "A consulta e download respeitam as mesmas permissões da turma.",
-      "rnf": [
-        "RNF-01",
-        "RNF-08",
-        "RNF-19"
-      ],
-      "rules": [
-        "RN-06",
-        "RN-20"
-      ],
-      "freq": "Alta",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-27.md",
-      "primary": [
-        "AT-08",
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 28,
-      "f": "F-28",
-      "rf": "RF-28",
-      "cdu": "CDU-28",
-      "name": "Manter Atividade",
-      "summary": "Criar, atualizar e encerrar tarefas, exercícios e avaliações com prazo",
-      "nec": "NEC-07",
-      "actors": "AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O professor abre atividades de turma própria.",
-        "O sistema apresenta campos de título, instruções, prazo, pontuação máxima e forma de entrega.",
-        "O professor preenche e confirma.",
-        "O sistema valida prazo, pontuação e autorização, grava e publica a atividade."
-      ],
-      "alt": [
-        "P1: Professor edita atividade própria; o sistema preserva entregas existentes e registra mudanças de prazo.",
-        "P1: Professor encerra atividade; o sistema bloqueia novas entregas.",
-        "P3: Cancelamento não altera atividade."
-      ],
-      "exc": [
-        "P4: Prazo inválido, pontuação não positiva ou erro de armazenamento: o sistema não publica a atividade."
-      ],
-      "pre": "Turma ativa sob responsabilidade do ator.",
-      "post": "Atividade publicada, atualizada ou encerrada.",
-      "accept": "Atividade com prazo e pontuação válidos é visível aos participantes; encerrada não aceita novas entregas.",
-      "rnf": [
-        "RNF-05",
-        "RNF-08",
-        "RNF-18"
-      ],
-      "rules": [
-        "RN-06",
-        "RN-15",
-        "RN-16"
-      ],
-      "freq": "Média",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-28.md",
-      "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 29,
-      "f": "F-29",
-      "rf": "RF-29",
-      "cdu": "CDU-29",
-      "name": "Consultar Atividades",
-      "summary": "Acessar orientações, prazos e situação das atividades",
-      "nec": "NEC-07",
-      "actors": "AT-08, AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O usuário abre atividades de turma acessível.",
-        "O sistema valida vínculo e apresenta atividades com prazo e estado.",
-        "O usuário seleciona atividade.",
-        "O sistema apresenta instruções e estado da entrega própria, ou visão de gestão para professor responsável."
-      ],
-      "alt": [
-        "P2: Usuário filtra por pendentes, entregues ou encerradas.",
-        "P2: Se não houver atividade, o sistema informa lista vazia."
-      ],
-      "exc": [
-        "P4: Atividade removida ou acesso revogado: o sistema recusa detalhes restritos."
-      ],
-      "pre": "Vínculo ativo com turma ou responsabilidade docente.",
-      "post": "Nenhuma atividade ou entrega alterada.",
-      "accept": "Estudante visualiza apenas o estado de sua própria entrega; professor acessa as informações de gestão da turma.",
-      "rnf": [
-        "RNF-01",
-        "RNF-08",
-        "RNF-10"
-      ],
-      "rules": [
-        "RN-06",
-        "RN-07",
-        "RN-15"
-      ],
-      "freq": "Alta",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-29.md",
-      "primary": [
-        "AT-08",
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 30,
-      "f": "F-30",
-      "rf": "RF-30",
-      "cdu": "CDU-30",
-      "name": "Submeter Atividade",
-      "summary": "Entregar trabalho e consultar situação de sua entrega",
-      "nec": "NEC-08",
-      "actors": "AT-08",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O estudante abre atividade disponível.",
-        "O sistema verifica vínculo, prazo e instruções de entrega.",
-        "O estudante informa resposta ou anexa arquivo permitido e confirma.",
-        "O sistema valida prazo e conteúdo, grava a entrega e apresenta recibo com data e estado."
-      ],
-      "alt": [
-        "P1: Estudante consulta entrega própria já registrada.",
-        "P3: Antes do prazo, estudante substitui a entrega quando a atividade permitir; o sistema registra nova versão."
-      ],
-      "exc": [
-        "P4: Prazo vencido, turma encerrada, arquivo inválido ou falha de gravação: o sistema não confirma nova entrega."
-      ],
-      "pre": "Atividade publicada, turma ativa e vínculo autorizado.",
-      "post": "Entrega registrada com data; nenhuma nota atribuída automaticamente.",
-      "accept": "Entrega válida dentro do prazo recebe confirmação; fora do prazo é recusada pela regra inicial.",
-      "rnf": [
-        "RNF-05",
-        "RNF-08",
-        "RNF-19"
-      ],
-      "rules": [
-        "RN-06",
-        "RN-07",
-        "RN-15",
-        "RN-20"
-      ],
-      "freq": "Alta",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-30.md",
-      "primary": [
-        "AT-08"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 31,
-      "f": "F-31",
-      "rf": "RF-31",
-      "cdu": "CDU-31",
-      "name": "Avaliar Entregas",
-      "summary": "Avaliar entregas, atribuir notas dentro da escala da atividade e atualizar feedback",
-      "nec": "NEC-08",
-      "actors": "AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O professor abre entregas de atividade de turma própria.",
-        "O sistema verifica responsabilidade e lista entregas autorizadas.",
-        "O professor seleciona entrega, informa nota e feedback e confirma.",
-        "O sistema valida faixa de pontuação, grava a avaliação e disponibiliza somente ao estudante avaliado."
-      ],
-      "alt": [
-        "P3: Professor atualiza nota ou feedback já registrado e informa justificativa; o sistema mantém histórico da alteração.",
-        "P2: Sem entregas, o sistema apresenta lista vazia."
-      ],
-      "exc": [
-        "P4: Nota fora da faixa, professor sem autorização ou falha de gravação: o sistema não altera a avaliação."
-      ],
-      "pre": "Entrega existente em turma sob responsabilidade do ator.",
-      "post": "Avaliação registrada ou atualizada; estudante pode consultar a própria.",
-      "accept": "Nota superior à pontuação máxima é rejeitada; avaliação válida aparece apenas para o aluno avaliado e professor responsável.",
-      "rnf": [
-        "RNF-05",
-        "RNF-08",
-        "RNF-10",
-        "RNF-18"
-      ],
-      "rules": [
-        "RN-07",
-        "RN-08",
-        "RN-16"
-      ],
-      "freq": "Média",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-31.md",
-      "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 32,
-      "f": "F-32",
-      "rf": "RF-32",
-      "cdu": "CDU-32",
-      "name": "Consultar Desempenho Individual",
-      "summary": "Acessar notas e feedback próprios",
-      "nec": "NEC-08",
-      "actors": "AT-08",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O estudante abre seu desempenho acadêmico.",
-        "O sistema identifica os vínculos e consulta apenas notas e feedback do próprio estudante.",
-        "O estudante seleciona turma ou atividade.",
-        "O sistema apresenta resultados disponíveis, pontuação máxima e estado de avaliação."
-      ],
-      "alt": [
-        "P2: Se não houver nota, apresenta aguardando avaliação, sem interpretar como zero.",
-        "P3: Estudante consulta outra turma da qual participa."
-      ],
-      "exc": [
-        "P2: Tentativa de acessar resultado de outro estudante: o sistema recusa a consulta."
-      ],
-      "pre": "Há vínculo acadêmico autorizado.",
-      "post": "Nenhum resultado é alterado.",
-      "accept": "Usuário não pode obter notas de outro estudante pela interface nem por requisição direta.",
-      "rnf": [
-        "RNF-01",
-        "RNF-08",
-        "RNF-10"
-      ],
-      "rules": [
-        "RN-07",
-        "RN-08",
-        "RN-16"
-      ],
-      "freq": "Alta",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-32.md",
-      "primary": [
-        "AT-08"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 33,
-      "f": "F-33",
-      "rf": "RF-33",
-      "cdu": "CDU-33",
-      "name": "Acompanhar Desempenho da Turma",
-      "summary": "Consultar resultados individuais e coletivos de turmas próprias",
-      "nec": "NEC-08",
-      "actors": "AT-03",
-      "priority": "Importante",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O professor abre desempenho de turma própria.",
-        "O sistema verifica responsabilidade e apresenta lista de atividades, entregas e avaliações.",
-        "O professor seleciona uma atividade ou estudante.",
-        "O sistema apresenta os resultados autorizados e resumo de entregas e notas disponíveis, distinguindo ausência de nota."
-      ],
-      "alt": [
-        "P3: Professor consulta visão coletiva com contagem de entregas e média apenas das notas registradas.",
-        "P2: Sem avaliações, o sistema mostra ausência de dados, não média zero."
-      ],
-      "exc": [
-        "P2: Professor de outra turma não recebe os dados."
-      ],
-      "pre": "Turma sob responsabilidade do professor.",
-      "post": "Nenhuma avaliação alterada.",
-      "accept": "Resumo coletivo usa somente turma própria e exclui notas não registradas do cálculo da média.",
-      "rnf": [
-        "RNF-01",
-        "RNF-08",
-        "RNF-10"
-      ],
-      "rules": [
-        "RN-07",
-        "RN-08",
-        "RN-16"
-      ],
-      "freq": "Média",
-      "value": "Médio",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-33.md",
-      "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 34,
-      "f": "F-34",
-      "rf": "RF-34",
-      "cdu": "CDU-34",
-      "name": "Manter Comunicado",
-      "summary": "Publicar, editar e retirar avisos de turmas próprias",
-      "nec": "NEC-07",
-      "actors": "AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O professor abre comunicados de turma própria.",
-        "O sistema apresenta formulário de título e texto.",
-        "O professor preenche e confirma.",
-        "O sistema registra o comunicado e o apresenta aos participantes autorizados."
-      ],
-      "alt": [
-        "P1: Professor edita ou retira comunicado próprio; o sistema atualiza a exibição.",
-        "P3: Cancelamento preserva registros."
-      ],
-      "exc": [
-        "P4: Conteúdo inválido, acesso indevido ou falha de gravação: o sistema não publica."
-      ],
-      "pre": "Turma sob responsabilidade do professor.",
-      "post": "Comunicado criado, editado ou retirado.",
-      "accept": "Participantes da turma veem o aviso; usuários externos à turma não o consultam.",
-      "rnf": [
-        "RNF-08",
-        "RNF-05",
-        "RNF-12"
-      ],
-      "rules": [
-        "RN-06"
-      ],
-      "freq": "Média",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-34.md",
-      "primary": [
-        "AT-03"
-      ],
-      "secondary": []
-    },
-    {
-      "n": 35,
-      "f": "F-35",
-      "rf": "RF-35",
-      "cdu": "CDU-35",
-      "name": "Consultar Comunicados",
-      "summary": "Visualizar avisos das turmas autorizadas",
-      "nec": "NEC-07",
-      "actors": "AT-08, AT-03",
-      "priority": "Essencial",
-      "module": "M04",
-      "screen": "turmas",
-      "main": [
-        "O estudante ou professor abre comunicados de turma acessível.",
-        "O sistema verifica o vínculo e lista avisos disponíveis.",
-        "O usuário seleciona um comunicado.",
-        "O sistema apresenta título, texto, autoria e data."
-      ],
-      "alt": [
-        "P2: Se não houver comunicados, apresenta estado vazio.",
-        "P3: Usuário filtra avisos por data quando disponível."
-      ],
-      "exc": [
-        "P4: Comunicado retirado ou acesso revogado: o sistema não exibe conteúdo privado."
-      ],
-      "pre": "Vínculo autorizado ou responsabilidade pela turma.",
-      "post": "Nenhum comunicado é alterado.",
-      "accept": "Aviso privado é acessível somente a participantes autorizados e professor responsável.",
-      "rnf": [
-        "RNF-01",
-        "RNF-08",
-        "RNF-12"
-      ],
-      "rules": [
-        "RN-06"
-      ],
-      "freq": "Alta",
-      "value": "Alto",
-      "phase": "E2 — gestão acadêmica",
-      "path": "casos-de-uso/M04/CDU-35.md",
-      "primary": [
-        "AT-08",
         "AT-03"
       ],
       "secondary": []
@@ -1783,7 +1312,7 @@
       ],
       "pre": "Existe conta elegível para ação administrativa.",
       "post": "Estado da conta atualizado com registro de ação.",
-      "accept": "Conta suspensa não autentica; gestão não disponibiliza mensagens ou notas privadas.",
+      "accept": "Conta suspensa não autentica; gestão não disponibiliza mensagens privadas.",
       "rnf": [
         "RNF-08",
         "RNF-11",
@@ -2013,7 +1542,7 @@
       ],
       "pre": "Existe denúncia registrada.",
       "post": "Denúncia tratada ou mantida pendente; medida e justificativa registradas.",
-      "accept": "Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas ou notas do denunciado.",
+      "accept": "Moderação consegue tratar item denunciado sem abrir todas as mensagens privadas do denunciado.",
       "rnf": [
         "RNF-08",
         "RNF-11",
